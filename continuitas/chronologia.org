@@ -1,0 +1,19 @@
+#+TITLE: Chronologia
+#+LANGUAGE: en
+
+* Proposed pre-narrative sequence
+- Valeria and Caelus live their separate adult lives in the original world.
+- Caelus arrives in the new world first, perhaps a few weeks before Valeria.
+- Valeria arrives, retaining her identity and memories.
+- They meet during the first volume.
+
+This is an ordering proposal, not a dated record of events. Details must be reconciled with the actual manuscript.
+
+* Canonical timeline
+No chapter has yet been completed.
+
+| Volume/chapter | In-world date | Location | Event | Continuity consequences |
+|----------------+---------------+----------+-------+-------------------------|
+
+* Maintenance
+Add meaningful chronology and changes of location, capabilities, possessions, relationships and character knowledge as the story develops. Distinguish what the reader knows from what each character knows. Preserve prior committed narrative unless a deliberate revision is made. The register is a reference, not a replacement for reading the chapters.

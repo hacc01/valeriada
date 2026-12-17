@@ -1,0 +1,23 @@
+#+TITLE: Lingua et stilus
+#+LANGUAGE: en
+
+* Literary objective
+The manuscript is original Latin fiction, not translations of completed English chapters. Its language should be accessible and enjoyable for sustained reading, somewhat freer and richer than a beginner comprehensible-input text without becoming forbiddingly Ciceronian. The main measure is the success of the LN as literature.
+
+Aim for correct idiomatic syntax, natural word order, good handling of expression and aspect, a flexible vocabulary, and distinct character voices. Ancient, medieval and carefully formed Neo-Latin vocabulary can coexist where it is justified by the fictional and modern subject matter.
+
+* Register
+- Narrative: vivid, readable, rhythmically varied; avoid excessive periodic sentences and needless rare synonyms.
+- Dialogue: concise, expressive, idiomatic, with interruptions, ellipsis and familiar forms where natural. Characters should not all sound like orators.
+- Interior monologue: Valeria's thinking can move rapidly from careful observation to absurd enthusiasm; use sentence rhythm to accomplish that.
+- Philosophical moments: precision when needed, but no needless technical jargon elsewhere.
+- Comedy and flirtation: preserve directness, verbal timing and playfulness. Humor need not rely on untranslated Internet slang. Find Latin words that can genuinely carry the effect.
+- Fantasy language: select intelligible equivalents or create terms with a consistent inflection; avoid a cumbersome Latin explanation every time an invented concept appears.
+
+* Manuscript conventions (delegated defaults)
+Use UTF-8 Org files, Latin titles and running text without mandatory pedagogical macrons. Write chapter headings and dialogue consistently. Standardize names and inflections in [[file:../lexicon/lexicon.org]]. Number chapter files in reading order, e.g. 001.org; the volume index records titles and order. Do not include English summaries, translations, annotations or process notes in otherwise publishable chapters.
+
+A novel may include unusual idioms, expressive punctuation, comedic wordplay and invented terms; a deliberately irreverent expression need not be solemn. But neologisms should not be used indiscriminately merely because their roots are Latin.
+
+* Revision
+Check vocabulary, agreement, case use, tense sequence, idiom and person-reference in a second pass. Prefer recasting an awkward sentence over mechanically reproducing English word order. Check the emotional and comic effect after philological corrections; correct Latin is not automatically successful fiction.

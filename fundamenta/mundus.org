@@ -1,0 +1,30 @@
+#+TITLE: Mundus — Lyra
+#+LANGUAGE: en
+
+* Status
+This is a delegated working world, not a user-mandated atlas. Retain the essential anime isekai character; revise names, technical rules and geography freely if the novel benefits. Nothing below must all be introduced in Volume I.
+
+* Working identity
+Lyra (Latin: Lyra, -ae, feminine) is a colorful, tangible fantasy world with vigorous towns, wild landscapes, busy roads and regions whose magic makes them spectacular, dangerous or strange. The guiding image is a world one would be delighted to inhabit across many anime seasons, not a uniformly grim medieval simulation.
+
+Human societies coexist with elves, beastkin and other fantastical peoples. Appearance and temperament vary among individuals. No species is inherently an excuse for one-note characterization. Beauty is not uniformly distributed: the extraordinary beauty of the leads and selected adult cast is genuinely exceptional.
+
+There is room for dangerous dungeons, criminals, storms, monsters, political rivalries and difficult choices, as well as for delicious food, excellent inns, fashion, friendship and the pleasures of a sunny afternoon.
+
+* Initial region (proposal)
+The first volume may be set around Rivula, a prosperous but navigable river town with a lively central market, stone bridges, public fountains, leafy lanes, a busy guildhall, comfortable and cheap lodgings, bathhouses, small craft workshops and nearby training woods. Ruins in the surrounding limestone hills and old channels offer dangers close to civilization. People travel onward to larger cities, magical academies and remote regions.
+
+Rivula should feel lived in. Rent, food, clothing, travel, wages, guild rules and the economy of novice employment can appear through scenes when they matter. Do not build an encyclopedic map before the leads have explored one neighborhood.
+
+* Magic
+A proposed local distinction is between natural aptitude, learned forms and the magical materials or tools that assist them. Practitioners improve through use, feedback and instruction. Distinct forms can include light, barriers, healing, elements, strengthening the body and enchanting ordinary objects. Magic should make a visible difference to work, fashion, leisure and daily life, not merely combat.
+
+Start with a few clear limits: effort is finite, skill and familiarity matter, and a spell cannot conveniently resolve every unrelated problem. Define tighter rules as the story requires them. A visible stat interface, numerical level system or cosmic administrator is optional, not required. A guild's assessments and ranks may be more useful at first than an omnipresent game UI.
+
+* Society and adventure
+Adventuring guilds provide authentication, paid commissions, training, useful contacts and a place for recurring characters to meet. They are not the only institution in the world. Crafters, traders, scholars, inns and civic authorities create alternative kinds of competence and social interaction.
+
+The world should offer expressive fantasy fashions and ordinary social spaces that support the series' ecchi comedy. It need not require an awkward lore explanation for every daring adult costume. The fashion sense does not imply that every person behaves the same way or that everyone is romantically available.
+
+* Expansion
+Develop distant cities, races, magical schools, monsters, ruins and conflicts through distinct future arcs. Do not turn a possible series-long cast or geographic list into the agenda for a single volume. Prefer local depth and recurring places over constant relocation. No cosmological secret has to dictate the ultimate plot.

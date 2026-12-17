@@ -1,0 +1,29 @@
+#+TITLE: Registrum canonis
+#+LANGUAGE: en
+#+DATE: 2026-12-17
+
+* Authority and status
+This first foundational edition distinguishes established artistic decisions from delegated, revisable choices. A working proposal is not a published event. Later explicit corrections and completed approved manuscripts must be reflected here; do not silently change a significant premise.
+
+* Established by the project discussion
+- Series and repository: Valeriada / valeriada. Major Latin literary project for Bibliotheca Caeliana, manuscripts in Org.
+- Genre: unmistakably anime/LN fantasy isekai, ecchi romantic comedy, copious fanservice both feminine and masculine, adventure and everyday life. Never let it drift into conventional Western fantasy or lose its anime sensibility.
+- Protagonist Valeria; distinctively golden design, with honey-blonde hair, turquoise eyes, an extraordinarily beautiful feminine face, voluptuous hourglass figure and 160 cm height. Attractive before isekai, but her new anime embodiment represents a much more extraordinary ideal.
+- Valeria is a 27-year-old adult, reclusive and intellectually cultured, a connoisseur of both masculine and feminine anime beauty, with feminine aesthetic self-identification and masculine erotic desire. Essentially inexperienced romantically. Outwardly composed, privately exuberant, irreverent and intensely desirous.
+- Caelus is her masculine romantic ideal, and both are strongly susceptible to desire. Their sexual tension is electric and reciprocal. His romantic interest is Valeria, but he remains genuinely susceptible to feminine beauty in general. Adult women may develop crushes on him; a pseudo-harem analogy describes some comedy, not an actual harem. Valeria's romantic focus is primarily Caelus. Neither should be written as a stock stereotype.
+- The relationship is a continuing source of narrative pleasure. Romantic advances should not be erased to prolong tension artificially.
+- The visual identity should delight in extravagant femininity and harmonious masculine beauty. No canonical image has been chosen or generated for these characters as part of this edition.
+
+* Delegated working defaults (subject to revision by literary judgment)
+- Both originally from our world, arrive independently in idealized adult embodiments, Caelus arriving somewhat earlier. The series is not required to reveal an ultimate cause for transmigration.
+- Caelus provisionally 27 years old, 188 cm, black hair, bright blue eyes. Both initially human or outwardly human.
+- First-person Valeria narration, with clearly identified occasional alternate viewpoints if useful.
+- Accessible literary Latin without routine macrons; editable editorial guidance in English.
+- The proposed world name Lyra, starting town Rivula, magic's ordinary and adventurous uses, Valeria's magical affinities and Caelus's martial affinities.
+- Opening region and loose Volume I direction; exact meeting, supporting cast, titles and chapter structure remain open.
+
+* Matters not fixed
+Ultimate cosmology; world map; precise magic taxonomy; backstories beyond the profiles; secondary cast and long-term arc; final clothing or character art; volume counts; complete romantic chronology; Bibliotheca Caeliana import conventions.
+
+* Narrative canon
+No completed canonical narrative events yet. This register describes premises only. See [[file:chronologia.org]].

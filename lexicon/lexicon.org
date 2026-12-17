@@ -1,0 +1,38 @@
+#+TITLE: Lexicon Valeriadae
+#+LANGUAGE: en
+
+* Scope
+A small starter lexicon, not a definitive Latin vocabulary. The choices below are suggestions for drafting; revise them in context. If a term is established in published prose, record its meaning and inflection here and maintain consistency. Do not force a neologism where ordinary Latin works.
+
+* Names
+| Form | Genitive | Gender | Note |
+|------+----------+--------+------|
+| Valeria | Valeriae | f. | Protagonist |
+| Caelus | Caeli | m. | Romantic lead; vocative Caele |
+| Valeriada | Valeriadae | f. | Project/series title, modern coined name |
+| Lyra | Lyrae | f. | Working world name |
+| Rivula | Rivulae | f. | Working town name |
+
+* Ordinary terms and adaptive uses
+| Latin | Intended meaning |
+|-------+------------------|
+| alter mundus / alter orbis | another world |
+| magus / maga | magic practitioner |
+| magia | magic |
+| incantatio | spell, incantation (context) |
+| tutela / saeptum | protection or enclosure; choose terminology for barrier magic in context |
+| collegium | association or guild; qualify if needed |
+| explorator / exploratrix | explorer or scout |
+| merces | pay, compensation |
+| hospitium / deversorium | lodging; lodging house depending on context |
+| thermae | baths |
+| amictus / vestitus | attire |
+| pulchritudo / forma | beauty / form or appearance |
+| desiderium / libido | desire (distinct shades according to context) |
+| nates | buttocks |
+| coxae | hips (check precise intended sense) |
+| lumbi | loins |
+| lacerti | upper arms |
+
+* Method
+Choose words as a novelist, not a glossary translator. Modern genre concepts may be expressed descriptively, with natural Latin phrases or transparent coinages. Preserve idiomatic declension. Valeria may remember original-world otaku terminology, but the narrative should not depend on clusters of unexplained loans. Any playful coined terms should be motivated by character voice.

@@ -1,0 +1,27 @@
+#+TITLE: Principia narrativa
+#+LANGUAGE: en
+
+* Genre comes first
+An anime/light novel written in Latin, not Western fantasy with anime traits pasted on afterward. The image of a panel, an episode or a particularly expressive character reaction can be a useful aid to staging, but prose must be pleasurable in its own right.
+
+The genre should remain apparent in ordinary connective scenes, not just in action sequences or suggestive episodes. Expressive characterization, lively conversational exchanges, vivid visuals, sudden comic reversals, recognizable isekai situations, strong aesthetics, and vivid relationships form a persistent atmosphere.
+
+* Viewpoint (working choice)
+Default to first-person Valeria. Her internal commentary is an opportunity for individuality, not an obligation to explain every event. Let the gap between what she observes, thinks, says and does generate humor and character. She can be wrong about Caelus's state of mind; do not narrate his thoughts inside her viewpoint. Selected later Caelus interludes can be used when they add something substantial, with clear viewpoint boundaries. A close third-person form is an allowable revision if the novelist finds it better expresses her voice; do not oscillate accidentally.
+
+* Narrative rhythm
+- Write actual scenes with action, dialogue, response and changing circumstances, not synopses masquerading as chapters.
+- Spend time on first encounters, novice discoveries, clothing and equipment, inns, street food, guild life, training and the incidental pleasures of the world. An episode need not solve a grand problem to deserve space.
+- Do not let the premise consume the volume in exposition. Show the world's rules gradually in lived experience.
+- Comedy can use expressive reactions, physical staging, well-timed interruptions, displaced dignity, misunderstanding with quick repair, and unusually candid banter. Avoid repetitious stock blushing, generic quips and modern meme-speak that destroys immersion.
+- Preserve a narrative arc within each volume and allow breathing room. Every volume should leave the reader with a changed relationship, new memories and reasons to return.
+- Give adventure its own pleasures and consequences instead of treating it as an excuse for dating. The story should be able to move between danger, serenity, absurdity and tenderness.
+- Beauty should be enthusiastically visible and sometimes the focus of a scene. Different characters can have different kinds of beauty. Most inhabitants are relatively ordinary, so the exceptional retain their effect.
+
+* Aesthetic traps
+A synopsis calling a scene funny, sensual or electric is not the same as a scene achieving those effects. Be suspicious of generic therapeutic dialogue, embarrassed moral instruction, over-sober pacing, redundant exposition, or continual meta commentary about genre conventions. Likewise, don't write a succession of lewd gags that could be exchanged between any two anonymous characters. The appeal is this combination of personalities and aesthetic desires.
+
+The leads' philosophical interests should occasionally produce genuine intellectual texture. They may have long discussions when appropriate, but the novel is not a vehicle to reveal a philosophical system. Intellectual sophistication can appear in observation, ingenuity and humor.
+
+* Revision questions
+After drafting, ask whether the scene feels like this particular Japanese-inspired LN with these characters; whether its dialogue, visual staging and comic rhythm work; whether attraction is actually dramatized when called for; whether Valeria is acting rather than simply looking; whether the plot has been rushed; and whether the Latin sounds like readable narrative rather than a literal translation. Revise the scene itself rather than adding explanatory labels.
