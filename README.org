@@ -1,0 +1,31 @@
+#+TITLE: Valeriada
+#+SUBTITLE: Fabula de Valeria, Caelo et altero mundo
+#+LANGUAGE: en
+
+Valeriada is an original, long-form Latin fantasy light novel series for the Bibliotheca Caeliana: isekai, ecchi romantic comedy, adventure and slice of life. Its central figure is Valeria, a cultured and incorrigibly mischievous adult otaku who finds herself living in the sort of fantasy world she formerly admired in fiction. Its principal romance is with Caelus.
+
+This repository is the canonical literary workspace, not the reader application. The novel itself is to be written in Latin. Editorial documents are in English for precision; everything except the operational AGENTS.md is in Org format.
+
+* Status
+Foundational edition 0.1. No chapters have yet been commissioned or completed. The project is ready for literary development, not a finished novel.
+
+* Reading order for collaborators
+- [[file:fundamenta/identitas.org][Identity and aesthetic charter]]
+- [[file:personae/valeria.org][Valeria]]
+- [[file:personae/caelus.org][Caelus]]
+- [[file:fundamenta/amor-et-eros.org][Romance, attraction and fanservice]]
+- [[file:fundamenta/mundus.org][World]]
+- [[file:fundamenta/argumentum.org][Premise and narrative direction]]
+- [[file:fundamenta/principia-narrativa.org][Narrative craft]]
+- [[file:fundamenta/lingua-et-stilus.org][Latin and style]]
+- [[file:volumina/volumen-01/index.org][Volume I workshop brief]]
+- [[file:continuitas/canon.org][Canon and decision authority]]
+- [[file:continuitas/chronologia.org][Continuity register]]
+- [[file:lexicon/lexicon.org][Working lexicon]]
+- [[file:illustrationes/index.org][Illustration direction]]
+
+* Manuscript
+Each volume has its own index and numbered chapter files under capitula/. A reading order in its index will distinguish publishable Latin chapters from working material. No particular Bibliotheca Caeliana ingestion schema is assumed yet; verify the reader's requirements before integration.
+
+* Principle
+An anime light novel written in Latin, not a conventional fantasy novel wearing anime accessories. The romantic relationship is a continuing source of stories, not the point at which the story ends.
