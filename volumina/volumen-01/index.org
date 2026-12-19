@@ -27,6 +27,4 @@ The foundation is sufficiently specific to begin a substantial first-volume comm
 - [[file:capitula/003.org][III. Quae pars vestis plurimi constet]]
 - [[file:capitula/004.org][IV. De lucro quod capi potest ex una lutra]]
 - [[file:capitula/005.org][V. Si vigilas, verte paginam]]
-
-* Workshop
-capitula/006.org in progress. See [[file:resume.org][handoff]].
+- [[file:capitula/006.org][VI. Pars adversa]]
