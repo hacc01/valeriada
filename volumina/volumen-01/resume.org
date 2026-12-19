@@ -11,13 +11,14 @@
 - capitula/009.org — complete draft (1802 words)
 - capitula/010.org — complete draft (1666 words)
 - capitula/011.org — complete draft (2639 words)
+- capitula/012.org — partial (817 words)
 
-Manuscript words (whitespace count) 22432
+Manuscript words (whitespace count) 23249
 
 * Last scene and continuity
-XI. They both misread water echoes, find each other by touch and flush out the blockage. Tibus collects them. Bite on left, bruise right. Blackout/afterimage limit next.
+XII. Satur’s mistake, repaired, launch permitted. Valeria temporarily unable to distinguish what she sees, no more magic today.
 
 * Next
-XII recovery and inspection. Tibus’s advice did not work as planned. Resolve technical stakes. Give the pair a real disagreement and decision. Reconcile time of Tibus rescue.
+Quiet day recovery. Deal with Caelus getting overprotective, mutual choice. Her own idea for the play uses rehearsed gestures, making a film using water and light without draining herself.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
