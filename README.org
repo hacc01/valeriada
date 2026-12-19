@@ -7,7 +7,7 @@ Valeriada is an original, long-form Latin fantasy light novel series for the Bib
 This repository is the canonical literary workspace, not the reader application. The novel itself is to be written in Latin. Editorial documents are in English for precision; everything except the operational AGENTS.md is in Org format.
 
 * Status
-Foundational edition 0.1. No chapters have yet been commissioned or completed. The project is ready for literary development, not a finished novel.
+Volume I is in progress. See the [[file:volumina/volumen-01/index.org][volume index]] for completed drafts.
 
 * Reading order for collaborators
 - [[file:fundamenta/identitas.org][Identity and aesthetic charter]]
