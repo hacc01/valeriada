@@ -12,13 +12,14 @@
 - capitula/010.org — complete draft (1666 words)
 - capitula/011.org — complete draft (2639 words)
 - capitula/012.org — complete draft (1702 words)
+- capitula/013.org — partial (833 words)
 
-Manuscript words (whitespace count) 24134
+Manuscript words (whitespace count) 24967
 
 * Last scene and continuity
-XII Day 8 rest. Revelation about image, his pictures, her home. Both are 27. No magic today.
+XIII vision returns. Old portrait of Venusta. Mother taught Titus V. Neria backup dress. Everyone sees Tullio’s affection.
 
 * Next
-XIII rehearsal, different approach to power, discover the role of dead wife’s sounds. Promise an evening together. XIV play, XV outcome and coda.
+Evening meal. Let him ask Valeria for a small part, plan the performance. Deal with magic limits in advance. Dates.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
