@@ -2,14 +2,14 @@
 
 - capitula/001.org — complete draft (2129 words)
 - capitula/002.org — complete draft (3078 words)
-- capitula/003.org — partial (1518 words)
+- capitula/003.org — complete draft (2136 words)
 
-Manuscript words (whitespace count) 6725
+Manuscript words (whitespace count) 7343
 
 * Last scene and continuity
-III fitting. Neria, tall red-haired elf, rents and sells clothes. Nine asses incl shoes, one down, one each week plus a walk past the shop.
+III ends at the bridge, holding hands. She owes eight, pays one and earns one per week. Hat loaned without bell, one as left, room key, brass clasp.
 
 * Next
-End chapter with street walk and negotiation about being seen. Include a lesson on what Caelus can do.
+IV let Rivula and guild unfold, miller interview. Keep the promise of tomorrow at the alley.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
