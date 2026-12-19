@@ -23,3 +23,6 @@ The foundation is sufficiently specific to begin a substantial first-volume comm
 
 * Capitula
 - [[file:capitula/001.org][I. Quidquid agis, prudenter agas et respice tectum]]
+
+* Workshop
+Chapter II in progress. See [[file:resume.org][editorial handoff]].
