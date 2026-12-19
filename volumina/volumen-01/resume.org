@@ -1,16 +1,14 @@
 #+TITLE: Volumen I — Editorial handoff
 
-* Working text
-- capitula/001.org — complete draft (2130 words)
-- capitula/002.org — complete draft (3079 words)
+- capitula/001.org — complete draft (2129 words)
+- capitula/002.org — complete draft (3078 words)
 
-Total prose words by whitespace count: 5209
+Manuscript words (whitespace count) 5207
 
-* Last checkpoint
-I and II complete in first draft, initial language and continuity pass done. Caelus looks back from the alley.
+* Last scene and continuity
+Opening pair intact. Day 1 morning, kitchen, after his second look. 3 asses, brass clasp. Otter bounty 12. Work at dawn.
 
-* Continue from here
-III opens with Mela and Valeria alone in the kitchen. Caelus is fetching a woman who rents clothes. Valeria wants to turn his head twice. Give the fitting room to breathe. Guild later, in pursuit of a miller’s 12-as reward for the escape route.
+* Next
+III fitting. Working arc through the guild and mill, a disused waterway beneath a riverside theatre and a night of moving pictures. Close the local adventure and give the pair a deliberate romantic choice. Keep first-person Valeria.
 
-* Working continuity
-Morning, first day. Red hair ribbon and loose curl. She has his brass clasp and 3 asses for today. White slip drying, green hood and linen borrowed. Mela’s husband is ill. Trial at dawn for 3 asses, show customers colors. Caelus recovered clothes. Neither knows the other's origin. The otter draws river water up to its tail, stole a clasp and stowed away in a basket. How it repeatedly escapes the locked mill is unknown. An illuminated edge helped Valeria project a pear. Touch disrupted it. Mela saw the projection of his abdomen. Caelus looked down after Valeria erased it.
+See also [[file:../../continuitas/chronologia.org][chapter record]].
