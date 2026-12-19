@@ -11,14 +11,14 @@
 - capitula/009.org — complete draft (1802 words)
 - capitula/010.org — complete draft (1666 words)
 - capitula/011.org — complete draft (2639 words)
-- capitula/012.org — partial (817 words)
+- capitula/012.org — complete draft (1702 words)
 
-Manuscript words (whitespace count) 23249
+Manuscript words (whitespace count) 24134
 
 * Last scene and continuity
-XII. Satur’s mistake, repaired, launch permitted. Valeria temporarily unable to distinguish what she sees, no more magic today.
+XII Day 8 rest. Revelation about image, his pictures, her home. Both are 27. No magic today.
 
 * Next
-Quiet day recovery. Deal with Caelus getting overprotective, mutual choice. Her own idea for the play uses rehearsed gestures, making a film using water and light without draining herself.
+XIII rehearsal, different approach to power, discover the role of dead wife’s sounds. Promise an evening together. XIV play, XV outcome and coda.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
