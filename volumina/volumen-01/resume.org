@@ -5,13 +5,14 @@
 - capitula/003.org — complete draft (2136 words)
 - capitula/004.org — complete draft (1554 words)
 - capitula/005.org — complete draft (1557 words)
+- capitula/006.org — partial (642 words)
 
-Manuscript words (whitespace count) 10454
+Manuscript words (whitespace count) 11096
 
 * Last scene and continuity
-V. Two moons. An e-reader gesture confirms shared Earth. Both moved. She hears her own voice from the cell. Caelus arrived eighteen days earlier.
+VI night. Revolving flat. Mela and Valeria replayed. Sapa rescued, small otter on arm, third tail inside.
 
 * Next
-VI explain voice as a phenomenon of the old players’ water apparatus. Observe the escape and why early answers fail. Allow sleep before work.
+Third tail attached stage costume, two real animals. Explain echo, how little one escapes, tag trades. Resolve 12-as case. Open larger story organically.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
