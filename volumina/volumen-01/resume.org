@@ -8,14 +8,14 @@
 - capitula/006.org — complete draft (2494 words)
 - capitula/007.org — complete draft (1643 words)
 - capitula/008.org — complete draft (1734 words)
-- capitula/009.org — partial (841 words)
+- capitula/009.org — complete draft (1802 words)
 
-Manuscript words (whitespace count) 17166
+Manuscript words (whitespace count) 18127
 
 * Last scene and continuity
-IX. Domitilla’s sea costume and Valeria’s first moving foam. Fifth share if proceeds. Day 2 ends.
+IX morning, their first kisses. Wet light records ‘Iterum’ involuntarily. Valeria tells reader the rest is private.
 
 * Next
-Morning encounter with Caelus. Resolve promises and fault at mill. Present deadline and an honest choice.
+X at theatre. Establish clear concrete danger, motive, deadline. Caelus's limited arm, the effect of the nova on visual magic.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
