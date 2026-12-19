@@ -14,14 +14,14 @@
 - capitula/012.org — complete draft (1702 words)
 - capitula/013.org — complete draft (1646 words)
 - capitula/014.org — complete draft (3480 words)
-- capitula/015.org — partial (2273 words)
+- capitula/015.org — complete draft (3255 words)
 
-Manuscript words (whitespace count) 31533
+Manuscript words (whitespace count) 32515
 
 * Last scene and continuity
-XV dinner. They choose one another, get a second key to garden. Letters. Closing coda to follow.
+XV closes Volume I. A second key, future journey and the page turned. First draft all chapters written. Review and title pending.
 
 * Next
-Polish halting dialogue before final. Last morning and decision for next journey. End on intimacy, fresh joke, not a cliffhanger.
+Literary and linguistic review, update front matter, establish end-state record.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].

@@ -1,6 +1,5 @@
 #+TITLE: XV. Utraque ex parte
 #+LANGUAGE: la
-#+COMMENT: IN PROGRESS
 
 Una res est quam summe admiror in litteris, quantum ego litteras novi. Quotiens quisquam amore captus ad cenam properat, parata cena est.
 
@@ -251,3 +250,127 @@ Adhuc restabat aliquid, ne eadem me brevitate qua fere usus erat ille conclusiss
 Quid?
 
 Legite ea quae de iis qui secretas legunt aliorum epistulas maiores vestri scripserunt.
+
+-----
+
+Mane antequam experrecta sum, mirabar per somnum quidnam in hac urbe canerent aves.
+
+Ea enim quae mihi proxima erat, postquam in aurem meam quattuor aut quinque res ab omni disciplina volucrum alienas insusurravit, ultimum ipsius sermonis, quod ego iam maxime audire volebam, sub ipsis plumis abscondit.
+
+Feci ut eam evigilans retinerem.
+
+Primum putavi me alienis capillis incubare.
+
+Tenui digitis unum nigrum, tenerum, ab ipsa radice paulum inflexum. Non traxi. Vim mihi adhibui. Vellem enim diu sic quiescere, aure sub illo mento, manu sub pulvino, illa verissima felicitate contenta qua potes, si quid dubitas num somniaveris, leniter tantum convertere caput.
+
+Quiescebam.
+
+Deinde, quia ista felicitas hoc habet vitii, quod necessario te convertas, converti.
+
+Vigilabat.
+
+«A», inquit, «iam tandem.»
+
+«Quam diu est ex quo vigilas?»
+
+«Aliquamdiu.»
+
+«Quomodo hoc spatium exegisti?»
+
+«Quam putas esse», inquit, «longitudinem omnium capillorum tuorum, si extremo cuiusque alterius initium commiseris?»
+
+Aderat mihi tum res magnae difficultatis dirimenda, quae mea capitis parte sub ipso esset, quae ipsius super me. Statui, si quo ordine hoc facere conveniret, maturius consultum iri.
+
+«Audin?» inquit.
+
+Per apertam fenestram ex horto aquae strepitus, tam similis illi quem memineram ut in eo per unam noctem nihil profecto mutatum esse crederes, subibat. Tussit aliquis in superiore contignatione. Mela aliquid ei respondit. In coquina secabatur panis.
+
+«Audio.»
+
+«Hoc», ait, «erat quod volebam.»
+
+Duorum dierum, vel trium, quasi domesticum mihi visum est illud silentium. Pridie fortasse ad id quod dixerat, nisi astutior mihi sententia succurrisset, artem aliquam meam ipso eius corpore experiri maluissem quam silentium ferre. Nunc, quamquam idem illud corpus erat et quidem, quatenus scire potui, omnino mihi permiserat ut ad eius notitiam accederem quibus artibus libuisset, tamen in eo quod antea numquam mihi evenerat, ut simul, nulla certa causa, eadem exspectaremus, incredibiliter delectabar.
+
+Dicam, si licet, breviter.
+
+Memini me ab eo die quo ad primum meum cubiculum, cum omnes ceterae aedes aliorum essent plenae, ipsam clavem meam accepi, nunquam cuiusquam consuetudine ita delectatam esse ut, cum aperirem vesperi ostium, non ex hoc ipso gauderem, quod, quicquid esset quod mihi placeret vel non placeret facere, poteram tum primum meum esse.
+
+Et haec tanta erat mihi libertas, ut, quotiens animo meo in proxima nocte aut proximo anno aut denique in altera vita coniugem pro arbitrio meo fingerem, semper ad illud tempus usque pervenirem quo ille, simulatque permisissem, discederet. De illo enim pacisci mihi cum amore nullo modo poteram. Possemne, si sibi ille vindicasset hoc unum, ut adesset, eadem qua solebam mente ad ea redire quae mihi reliqua in vita carissima essent?
+
+Itaque erat, scitote, lusus iste apud me egregie compositus. Eadem per omnia domus, idem hortus, idem vir. Sed semper si ego, exempli causa, librum de natura temporis legere vellem, ille ad flumen venatum ibat. Aut amicus eum quaerebat. Aut, re iam aliquanto miserius adducta, coactus erat exercitui praeesse.
+
+Penes hunc ipsum, qui a me distabat quantum a labro superiori inferius ubi parum pudenter dormio, altera iam erat clavis.
+
+Et tamen, credite mihi, tum primum, in eadem brevissima pausa ubi Mela duos panis frustulos secuit, intellexi me iam diu domi esse et tamen illum adhuc non abisse.
+
+«Caele.»
+
+«Quid?»
+
+«Suntne tibi milites?»
+
+«Duo.»
+
+«Quid?»
+
+Manum demisit ad utrumque meum pedem qui, nescio qua in pugna, per noctem totum stragulum occupaverant.
+
+«Hi», inquit, «si hieme quoque sic se gerent, pellamur oportet in exsilium.»
+
+«Hieme quoque?»
+
+Id unum non debui. Vidistisne iam quantum intersit inter ea omnia quae ille vere et cogitate mihi mandaverat in litteris et illam unam quam inepte ac sine ulla cogitatione dixerat hiemem?
+
+Quamobrem qui heri se a nullo hoste superari passus esset, nisi forte ab illa quae oculis eius obrepserat imago mea, tanta celeritate ad parietem reiectus est ut, cum primum ab osculis spatium datum esset, scire ipse vellet quonam verbo id effecisset.
+
+Non dixi. In dorso eius, qua nihil dolebat, per pollicem descripsi niveum illum qui mihi soli, ut putabam, iam omnibus rebus praeerat florem.
+
+«Prima nix», inquit.
+
+«Nos ubi erimus?»
+
+«In monte. Si verum est illud quod Tibus narrat, ab una parte digiti eius iam nix erit. Ex altera, qua spectat ad solem, tanta nascentur mala ut, si unum in duo dissecueris, duobus diebus et duabus noctibus...»
+
+«Scisne», interpellavi, «me ne ea quidem de causa velle meum equum cedere tibi?»
+
+«Quam ob rem?»
+
+«Quod in pictura, cum in dorso draconis erimus, ego sola in albo volo equo sedere.»
+
+«At equus meus», inquit, «rufus est.»
+
+«Est?»
+
+«Est. Equidem ne dono quidem iam alienum sumerem. Hic me et novit et amat, ut mihi videtur. En.»
+
+Porrexit manum ultra lecti marginem ad eam ipsam sarcinam parvam in qua, dum a Minerva redimus, librum et cetera quae illi opus erant abscondita esse putaveram. Aperuit.
+
+In summa parte inter duo paria caligarum equus rufus, duorum fere digitorum altitudine, quattuor pedibus in aere iactatis vehementer hinnivit.
+
+«Caele», inquam, et, quidquid mihi illa die postea accidit, fateor hoc uno me esse merito castigatam quod tam diu, cum tot essent in illo mundo homines et res de quibus aliquid quaerere cuperem, uni viro me dedidissem.
+
+«Quid est?»
+
+«Quamdiu iam equum habes?»
+
+«A primo die.»
+
+«Et mihi ne verbum quidem de eo?»
+
+«De quo ipsorum?»
+
+Hoc ultimum mihi satis fuit. Erecta me in eum conieci. In lectum e sacculo inter vestes provoluta est ingens alia rerum copia, et in ea cum vir iaceret omnium quos in vita videram longe pulcherrimus, digito designans rerum singula genera, mihi tamen, ex eo loco usque ad extremam lecti spondam, difficillimum fuit iter.
+
+Ibi enim sub extrema pagina, aliud agens et ad me, ut iam solebant omnia quae in eo cubiculo pulchra fuerant, primum dorsum vertens, pascebatur in ipsa charta albus equus.
+
+Gravissime, ne quis ex vobis dubitet, ad extremam paginam progressa priores eius pedes e margine in palmam meam recepi.
+
+Tum, quia Caelus altera ex parte supino capite aderat ut sciret utrum a me discessurus esset, et, quem nuper mihi sola vindicare volebam, ipsa pagina iam utrumque nostrum satis bene continebat,
+
+«Caele», inquam.
+
+«Hem?»
+
+«Verte.»
+
+FINIS VOLVMINIS PRIMI
