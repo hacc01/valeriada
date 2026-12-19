@@ -34,6 +34,4 @@ The foundation is sufficiently specific to begin a substantial first-volume comm
 - [[file:capitula/010.org][X. In quo duae sunt Veneres]]
 - [[file:capitula/011.org][XI. Puellae quae dracones occidunt]]
 - [[file:capitula/012.org][XII. Duo denarii]]
-
-* Workshop
-capitula/013.org in progress. See [[file:resume.org][handoff]].
+- [[file:capitula/013.org][XIII. Qui semel audiunt]]

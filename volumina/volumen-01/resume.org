@@ -12,14 +12,14 @@
 - capitula/010.org — complete draft (1666 words)
 - capitula/011.org — complete draft (2639 words)
 - capitula/012.org — complete draft (1702 words)
-- capitula/013.org — partial (833 words)
+- capitula/013.org — complete draft (1646 words)
 
-Manuscript words (whitespace count) 24967
+Manuscript words (whitespace count) 25780
 
 * Last scene and continuity
-XIII vision returns. Old portrait of Venusta. Mother taught Titus V. Neria backup dress. Everyone sees Tullio’s affection.
+XIII. Venusta chose Tullio seven years running. Argented letter stencil. Intentional dinner date tomorrow after the play. Vision returned and mended via borrowed light.
 
 * Next
-Evening meal. Let him ask Valeria for a small part, plan the performance. Deal with magic limits in advance. Dates.
+XIV the play. Seed the candidate list, arrow, lovers and last boat. Restored picture for father. Give audience a turn. XV Their dinner and coda.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
