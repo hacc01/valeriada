@@ -1,15 +1,15 @@
 #+TITLE: Volumen I — Editorial handoff
 
 * Working text
-- capitula/001.org — partial (1317 words)
+- capitula/001.org — complete draft (2113 words)
 
-Total prose words by whitespace count: 1317
+Total prose words by whitespace count: 2113
 
 * Last checkpoint
-I, second scene. The laundress has overheard her choice of avatar.
+I complete. Caelus says he preferred the return walk because he saw her face.
 
 * Continue from here
-Resolve the suspicion about the laundress’s hair. Introduce the wind and the opposite roof.
+Continue II immediately, with the laundry crossing and their first clear glimpse of each other. Keep the breakfast promise.
 
 * Working continuity
-A ladder beside a chimney, a narrow stretch of roof under the near end of the net. The white slip has an embroidered bow and arrow. Two-handled mirror shows the whole body and rotates the image. Neither woman has introduced herself.
+Mela is a horned laundry owner, gold scales, black hair, red knotted tunic, ring with scissors. Blue egg in chest. Red hair ribbon, white slip with embroidered arrow. Caelus arrived less than three weeks ago. No shared origin known. A missing third button on his trousers may be Mela's joke.

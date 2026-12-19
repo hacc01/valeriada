@@ -12,6 +12,7 @@ A small starter lexicon, not a definitive Latin vocabulary. The choices below ar
 | Valeriada | Valeriadae | f. | Project/series title, modern coined name |
 | Lyra | Lyrae | f. | Working world name |
 | Rivula | Rivulae | f. | Working town name |
+| Mela | Melae | f. | Owner of the laundry by the Pons Vaccae |
 
 * Ordinary terms and adaptive uses
 | Latin | Intended meaning |

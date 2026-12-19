@@ -22,4 +22,4 @@ Do not convert this brief into a rigid scene sequence. No predetermined number o
 The foundation is sufficiently specific to begin a substantial first-volume commission. Before drafting, read all linked foundations and profiles. Develop a rough internal arc if useful, but preserve the freedom to discover details in scenes. Write the manuscript in Latin as a recognizable light novel. Commit coherent finished chapters periodically; keep the chronology and canon accurate as facts emerge. Revise on both literary and Latin grounds.
 
 * Capitula
-Chapter I is in progress. See [[file:resume.org][editorial handoff]].
+- [[file:capitula/001.org][I. Quidquid agis, prudenter agas et respice tectum]]
