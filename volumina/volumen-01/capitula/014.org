@@ -1,15 +1,23 @@
 #+TITLE: XIV. Quis mecum navigabit?
 #+LANGUAGE: la
 
-Non memini quid primum audiverim postquam ostia ad populum admittendum aperta sunt. Strepitum quidem talem ut non sim certa utrum intonuerit prius in ostio qui tesseras vendebat an ego ei maledixerim. Id memini me, cum in ima scaena e parvo subsellio erecta per foramen aspicerem, multos admodum viros ignotos vidisse. Illos, si simpliciter quod erat dicendum est, perquam benevolos esse arbitror. Simul enim ac, deposito in anteriorem gradum genu, in primum eum locum ubi convoluta erant vela subrepsi, clamores se adeo benigne excipiebant ut quicquid mihi de mea dignitate adhuc superesset in id unum contulerim ut recta humi progrederer.
+Primum mihi plausit civitas Rivulensis, cum quadrupes in scaenam irrepsi.
 
-«Quid isti vident?» rogavi ubi ad eum locum, in quo Mela quoque, nisi quod cornua illi fraudi erant, eodem genere itineris advenerat, perveni.
+Id quoque, si mihi credetis, invito Tito factum est. Expresse enim iusserat me ita sub velis ad lucernam meam subrepere ut a nemine viderer. Immo, cum primum genu in tabulato posui, etiam mihi visa sum satis bene latere. Caput certe totum sub velo erat.
+
+«Quid isti vident?» rogavi Melam, quae eadem via reptans cornu altero in velo haeserat.
 
 «Haec», ait, et me a tergo uno digito tetigit.
 
 In hanc me fortunam praecipitavit Neriae prudentia.
 
-Cum enim illa, ubi primum inter pulpitum et partem caveae semotis cancellis nihil praeter aquam interfore accepit, dixisset eos qui illuc ad res gerendas inter singulos actus accederent minime posse a spectantibus non videri, vehementer placuit Tito, qui iam tum suo iudicio in omnibus rebus parebat uxori, ut, quotquot eo munere fungebamur, Nymphas ageremus. Hinc alba illa mea vestis, qua me etsi in omni civitate pulcherrimam futuram esse credideram, qualis pernicies exstitit! Brevior bracis erat qua arctissime coxas complectebatur, longa qua in aquam serpebat, et per omnes sinus acu intexti pisces, qui, si quis modo abesset quinque passus, inter ipsas in quibus natare videbantur feminae formas apparebant magis quam in vestimento.
+«Qui inter actus scaenam instruent», dixerat, «ii, cum nihil iam inter eos et spectatores praeter aquam intersit, quo se abdent?»
+
+«Sint Nymphae!» dixerat Domitilla.
+
+Ergo factae sumus Nymphae. Quod ad me attinet, tantum mihi placuerat alba illa vestis ut in ea per totam urbem ire parata essem. Qua coxas arctissime complectebatur, brevior erat bracis meis. A latere tam longe defluebat ut ultimam fimbriam pisces morderent. Alii in ipsa veste intexti erant, iique, si quinque passus recessisses, per ipsam carnem natare videbantur.
+
+Unum in ea re parum exploraveram, quid facerent pisces, si ego in genua procubuissem.
 
 «Quid ais», inquam, «si et redeamus eadem via?»
 
@@ -21,13 +29,13 @@ Haec eram primo a vespera. Neque, si ad extremum me ita habuissem, tantam mihi g
 
 «Nymphae!»
 
-Sparguntur ab alto mensurae duae florum. Adest in media orchestra Tibus, indutus pelle illa quam nos in muro pro hippocampo male habebamus, tanto maiore capite quam corpore ut vix quemquam sobrius edere posset. Sic primum de improviso coram universa civitate maledixit ei qui scalas illuc posuerat.
+Sparguntur ab alto duo corbes florum. Adest in media orchestra Tibus, hippocampus, capite tam grandi ut primum gradum non viderit. Coram universa civitate ei qui scalas illuc posuerat ex animo maledixit.
 
 In hoc populo vix ullus fuit qui nesciret quid esset dicturus. Et tamen cum dictum est, ut humana omnia, etiam quibus assidue delectamur, ex eo sumunt voluptatem quod alios quoque ea delectare audimus, mihi quoque paene de manibus effluxit quae tantopere steterat lucerna.
 
 Quam erat exiguus hic mundus in quo tam facile dei ambulabant!
 
-E subsellio meo commode aspicere poteram Titum et Domitillam, quorum alter in navi illa per omnia maria errabat, altera nondum nata in concha sedens ab una ancillarum famem sibi malo temperabat. In mare decidit e manibus eius pomum atque id, dum placide inter deos fluctuat, statim omnis cavea summo cum gaudio agnovit.
+E subsellio meo commode aspicere poteram Titum et Domitillam, quorum alter in navi illa per omnia maria errabat, altera nondum nata in concha sedens malum quod ei ancilla dederat rodebat. In mare decidit e manibus eius pomum atque id, dum placide inter deos fluctuat, statim omnis cavea summo cum gaudio agnovit.
 
 «Malum!» clamat e superiore ordine puer.
 
@@ -37,7 +45,7 @@ E subsellio meo commode aspicere poteram Titum et Domitillam, quorum alter in na
 
 Eam tam bene ad Minervae similitudinem effinxerat Mela ut ipsa mulier de qua sumpserat exemplum, pullo sub ala intento, in pedes exsurgens iuraverit se, si columbi loco gallinae in partem hereditatis venissent, non tantam de eo malo litem olim futuram fuisse.
 
-Ibi veneri nascendae signum datum est.
+Ibi Veneri nascendae signum datum est.
 
 Saepissime expertus quisque in theatro, si forte cordi ei est aliqua quae scaenam ingredi debeat, novit quid faciat hoc brevissimum spatium, dum ille qui ante eam recitavit ultimum verbum exiit, illa autem nondum adest. Tum tanta mihi fuit in pedibus formido ut, si eis opus fuisset ad rem gerendam, ad hanc horam in primo gradu deserta sederem.
 
@@ -53,25 +61,31 @@ Incepit illa,
 
 /O luna, noli.../
 
-Primum ductum feci. Frigidum manubrium lucernae, circum id omnes digiti mei. Iam, quod disposueramus, Neria, ingenti hasta in caelum sublata, oram ultimam luminis obumbrare debebat. Sed antequam eam movere posset, ipsa Domitilla, adeo magnum inter nos intervallum natare didicerat, uno levi pede spumam quam descripseram reppulit.
+Primum ductum feci. Frigidum manubrium lucernae, circum id omnes digiti mei. Iam Neria hasta sublata extremam partem luminis obumbrare debebat. Sed antequam hastam movere posset, ipsa Domitilla, quae per has noctes etiam in luce natare didicerat, uno levi pede spumam quam descripseram reppulit.
 
 Euge, mea. Ita. Ita nunc converte latus. Exspecta, hic, hoc loco...
 
 /...tegere.../
 
-Meae spumae, ab una quasi ad alteram remigantes, leviter per ipsum Veneris corpus undabant. Transgressae iam sinum luminis paulatim aurei a summo umbilico, et ubi ad flexum illum tam libenter a me olim depictum pervenerunt, longissime remoratae...
+Per Veneris corpus fluctuat spuma. A sinu ad umbilicum descendit, sub umbilico in duos se dividit rivos. Ubi autem ad flexum illum, quem tam libenter depingere solebam, ventum est, ibi paulo diutius morata est.
 
 In medio eorum qui prope aquam sedebant exstitit vir immani cum gemitu.
 
 «Volo», clamavit, «addere assem, si tardius!»
 
-Tantus inde strepitus ortus est ut neque quaesivisse me ubi esset reliqua pars luminis meminerim neque Neriae, qua per totam longitudinem iacentis femoris candidum illud agmen intercepit, ingentis gratiae quidquam rettulerim.
+Subridens assem ostendit. Intuitus est me.
 
-Sed quicquid illius viri causa ea vespera populo apparuit, ex tota Domitilla, quae iam in conchae ora stabat amictu omni deposito, nihil ego spectavi nisi oculos. In quos, cum se ad me convertisset ad extremum illud
+Ego vero duos digitos sustuli.
+
+Si Neria non interposuisset hastam, scit Venus quid eo momento de honestate nostra actum esset.
+
+At in extremo cantu, cum Domitilla ad me conversa finiret illum versum,
 
 /...quod amo,/
 
-tantum subiit puellae cui bene quod valde optaverit evenerit, ut mihi omnia iam quae cupiveram accidisse putarem.
+nihil ego ex tota Venere vidi nisi oculos. Eadem illa mulier me aspiciebat quae sub ficu, inter quattuor pulvinaria sedens, tam sollicite quaesierat num vere mihi e mari nata esse videretur.
+
+Annui.
 
 Nondum finierat ipsa cantum cum a summo theatro usque ad gradus nostros tamquam una vox resonuit
 
@@ -83,7 +97,7 @@ Et illa, eodem illo mihi iam bene noto candore,
 
 Exinde, si quid mea testimonia valent, neminem umquam vidi tam felicem quam Titum. Tria tela, ea ipsa quae mihi ut fulminea viderentur elaboranda erant, egregie misit. Primum fugit luna. Alterum eidem in ore haesit, quam ob rem pueri timuerunt ne mortuo numine ad horam usque somni tenebrae essent. Tertio ita penitus fixo in corruente astro, ut illud in triginta et unam diversas feminas scinderetur, apparatus est ei laqueus cum totidem uxoribus.
 
-Quid hic interea Caelus meus? Ad primam iam uxorem libentissime cum Tito partes commutasset. Erat enim in ea veste sub qua uxor prima nitebat Neria, utraque aure candido serico involuta, oculis nigro ad umbram magis intendendam circumductis, toto per dorsum e cingulo iacinthino dependente lunae dimidio, quae, totiens quoties ea se ad sponsum missura erat, partem aversam, Neriae sane maximam, splendido cornu accipiebat.
+Quid hic interea Caelus meus? Ad primam iam uxorem libentissime cum Tito partes commutasset. Erat enim in ea veste sub qua uxor prima nitebat Neria, utraque aure candido serico involuta, oculis nigro ad umbram magis intendendam circumductis, toto per dorsum e cingulo hyacinthino dependente lunae dimidio, quod, totiens quoties ea se ad sponsum missura erat, partem aversam, Neriae sane maximam, splendido cornu accipiebat.
 
 Ab utraque parte sponsi altera eiusdem magnitudinis imago advenit, hac quidem longe deterior colore, quam tamen, cum ipsa fecissem, nihilo mihi minus licet laudare. Aliae ex aliis deinde, una ex propinquo, iam binae ternaeque longius, ut militis agmen in pictura efficere solemus, et tantum denique corniculum aureum supra tricesimum et primum caput.
 
@@ -93,9 +107,9 @@ Erubuit.
 
 Deus meus, etiam erubescere didicerat!
 
-Tanta me invasit cupiditas posterioris huius Caeli, cum Neriae ille sic raperetur ab auribus, ut me clam ab subsellio subduxerim, via, qua iam oportebat, per aquam ad eum accesserim, et, quia ei a tergo obrepseram, primum ad scapulas, dein ad extremam aurem surgens,
+Ita me cepit ille pudor eius, praesertim cum viderem quanta animi contentione utramque Neriae aurem adhuc spectaret, ut e subsellio delapsa per aquam ad eum furtim accesserim. A tergo adrepens primum ad scapulas eius, tum in digitos erecta ad ipsam aurem perveni.
 
-«Illam», dixerim, «ducito domum.»
+«Illam», inquam, «ducito domum.»
 
 Vix mortalis homo ita exsiluit.
 
@@ -105,7 +119,9 @@ Vix mortalis homo ita exsiluit.
 
 «Istam tuam lucernam. Triginta nescio quot illae uxores nonne sine te poterunt...»
 
-Miserum Titum! Cum una nequiquam de laqueo agebat. Omnes reliquae statim ubi averteram oculos festinanter, velut re aliqua alia maiore in urbe nuntiata, in unum angulum convenerant. Nunc ibi, mutuis amplexibus felicissimae, talia quae praesens referri vetat Neria faciebant intervallis, ut, cum eos qui in cavea erant illa de causa iam pridem cessisse a spectaculo priore intellexisset Titus, consilium aperte dederit praefectae 
+Miserum Titum! Cum una adhuc de laqueo agebat. Reliquae, simul atque oculos averteram, in unum angulum ad proximam lucernam confugerant. Triginta Neriae uno eodemque loco se convertebant, se inclinabant, manus sibi invicem eo imponebant ubi veram Neriam suas in coxas posuisse memineram.
+
+Titus, ubi sensit se iam neminem spectare, ad praefectam conversus est.
 
 «Duc me, amabo, in crucem, Vibia. Exspecto.»
 
@@ -129,7 +145,7 @@ Mulier illa fuit nostra mercatrix violarum.
 
 Ita omni, ut putabam, discrimine liberata, post Caelum per tenebras ire coepi.
 
-Longum illum sub plateis transitum, quem totiens lucente die peragraveram, ea nocte ne nossem quidem nisi e superiore parte subinde desuper ad nos pervenissent pedum ictus. Per singulos enim fornices creverat aqua quasi per vasa communicantia. Quod si quis ungue vel extremo sustentasset illam ex alto pendentem tenuitatem, tota res, ut puto, uno tempore eversa nos in ultimo loco retinuisset.
+Sub plateis per longum illum cuniculum ad molam ibamus. Vix eum agnovi. Singulae enim lampades, quas nos ipsi interdiu ad parietem affixeramus, iam in aqua pendere videbantur. Supra capita nostra resonabat terra.
 
 «Quid», inquam, «tam diu supra nos faciunt?»
 
@@ -141,21 +157,23 @@ Sub fornice proximo sedit senex.
 
 «Ad te», inquit Caelus, «volumus.»
 
-«Ergo,» ille, «quod mihi dederat, abstulistis?»
+«Ergo», ille, «quod mihi dederat, abstulistis?»
 
 «Quid dederat?»
 
-Tullio capite levato in Caelum aspexit. At ille subito, ne verbum quidem in fine expeditum, me manu sua subito prehendit et utrumque nos uno ictu prostravit.
+Sustulit Tullio caput. Eius per frontem ingens aliquid nigrum emicuit.
 
-Quam varie hoc postea narraverit Caelus, quanta exercitatione ad id quod factum est effugiendum opus fuerit, quotiens in palaestra didicerit oculos in illam partem intendere ubi minime putes fore quod vitare maxime velis, audiatis licet alio tempore. Ego scio me ruituram fuisse nisi ille me excepisset. Hoc quoque scio ei, cum ambo caderemus, tantum otii fuisse ut pectus meum magis quam suum ab eo ferri pondere defenderet quod per caput senis nullo eius damno venerat.
+Iam humi iacebam. Caeli dextra inter pectus meum et lapides erat.
+
+Multa postea audivi de palaestra, de oculis quo essent intendendi, de ratione vitandi ictus. Unum mihi idonee numquam explicavit Caelus, unde tantum otii habuisset ut, cum sibi ipse mentum ad saxum allideret, mihi etiam de papillis provideret.
 
 Erat ingens vectis, qualem in superiore mola videram.
 
-Ab una eius parte Sapa, posteriore toto corpore contra lapides innixa, ex omnibus oris partibus cruenta, summo conatu dentibus sustinebat. Ex altera, ubi in muro summum eius pondus excipiendum erat, pendebat, altera manu inferiorem trabem tenens, altera iam paene dilapsa, verus Tullio.
+Alterum eius caput Sapa, pedibus posticis contra lapides nixa, cruento ore tenebat. Ab altero, qua ferreus dens e pariete exciderat, una manu pendebat verus Tullio. Altera trabem sub aqua prensabat.
 
 «Ne accedatis!» clamavit. «Rursus saliet!»
 
-Hoc nobis periculum dederat ea res qua maxime nitebamur. Novam plane cataractam posuerant, et quidem ita bene ut ne gutta quidem per eam iam exiret. Multo igitur maius onus illi sustinendum erat. Quo sensim depresso, ea pars trabis in qua insidebat cardo a vetere ligno iam toto ad aquam verso discesserat.
+Postea mihi ostenderunt fabri quid accidisset. Tabulae novae tam bene inter se commissae erant ut ne gutta quidem per cataractam exiret. Totam igitur vim fluminis sustinebat cardo. Cardo ferreus erat. Trabs autem vetus, in quam eum egerant, intus tota putruerat.
 
 Haec vobis dico qui legere potestis, epotisque iam poculis duobus otium habetis ad potandum tertium.
 
@@ -165,31 +183,37 @@ Cepi eum ab imo indusio.
 
 «Quid agis?» interrogavit.
 
-«Petimus», inquam, «opem.»
+«Si tu», inquam, «vectem sustinueris, quis Tullionem trahet?»
 
-«Nullum est tempus.»
+«Tu.»
 
-«Tempus sufficit ut tu mihi ostendas qua in parte possim stare, ut simul a te non feriar.»
+Ad tertium fornicis lapidem me duxit. Duos hinc asseres ad ipsum senem pertinere vidi.
 
-Ibi, quae ante sex dies mihi imposita erat condicio, perbrevi sermone eadem inter nos confirmata est. Nam me, tertium fornicis lapidem calcantem, rogavit ne pedem inde moverem antequam ipse vocasset. Rogavi ego, quantum temporis mihi concederet.
+«Hic mane», inquit, «dum te voco. Altius enim quam modo saliet.»
 
-«Dum erit», respondit.
+«Et tu quo te recipies?»
+
+Ad sinistram ostendit quattuor gradus, quorum summum iam lambebat aqua.
+
+«Caele.»
+
+«Scio. Rogas.»
 
 Cum per illos dies satis saepe vidissem quam parva pedis parte nixus ingentia onera sustineret, satis ei credebam. Abierat tamen e me desiderium ut in tanto eius labore admirarer eum. Numquam amanti tam irata fui quam cum manum meam ab indusio solvit atque ad Sapam perrexit.
 
-«Sapa», inquit, «satis iam vixisti in familia mea ut noveris quid mihi sis.»
+«Sapa», ait tum vox in aqua, «satis iam vixisti in familia mea ut noveris quid mihi sis.»
 
-Eadem, eodem ipso vultu, eadem denique genae imbecillitate, inter me et iuvenem dicentis Tullionis imago surgit. A tergo eius aliae, quas statim prima meae lucis occasione partim oppressi, partim, ut ob unum solum mihi cor iam saliret, in ipsam pavimenti umbram averti.
+Inter me et Caelum surrexit idem ille senex. A tergo eius alius. Lucernam dederam. Sed ipsis in pedibus meis tremula nitebat una lampas. Eius lumen in pavimentum deflexi. Imaginibus una cum luce inclinatis, apparuit inter eas Caeli umerus.
 
 «Sapa», clamabat ipse Caelus, «solve!»
 
-Cecidit vectis. Obviam misit Caelus latus sinistrum, quantum id sinebat, magnoque gemitu intra exiguum tempus quantum opus erat eo umero effecit ut posset dextra manum senis apprendere. Sapa statim in aquam.
+Ut dentes aperuit Sapa, vectis in sublime emicuit. Subiit Caelus umero sinistro. Gemitum audivi. Tullionem iam dextra ad asseres trahebat.
 
 «Nunc!»
 
-A dextro latere pons, si pontem dices duos asseres tam multo inter se spatio distantes ut, si crus inter eos excidisset, vix tempus habuisses scire confregissesne illud. Eo me antea multa cum indignatione instruxerat ad descendendum, ut ei, si opus esset, e vestigio adesse possem.
+Per utrumque asserem cucurri. Ne nunc quidem, cum eum locum siccum video, intellego quo pacto potuerim tantum inter pedes intervallum facere.
 
-Tullionem traxi. Plus valuit timor quam illae duae hebdomades, quas olim per otium corporis exercendi causa, comparatis gravissimis ponderibus, magna cum pertinacia confeceram. Sed ubi primum pectore in asseribus fuit senex, ne unum quidem digitum ultra potui.
+Tullionem sub alis arripui. Plus valuit timor quam illae duae hebdomades, quas olim per otium corporis exercendi causa, comparatis gravissimis ponderibus, magna cum pertinacia confeceram. Sed ubi primum pectore in asseribus fuit senex, ne unum quidem digitum ultra potui.
 
 Aures mihi friguerunt.
 
@@ -205,13 +229,17 @@ Caelus cessit dimidium pedem.
 
 Alter.
 
-Ille vetus qui inter pedes meos iacebat ad vocem uxoris, ipse fortasse nihilo melius quam ea sciens quid sibi vellet, id fecit quod domi quondam singulis noctibus facere solebat.
+Senex oculos aperuit. Digitos in ligno movit. Aquam intentissime spectabat.
 
-Manum porrexit ad lumen.
+Et ego sciebam ubi illa tertium pulsatura esset. Per ipsam enim aquam videbam manum eius ad manum Tullionis ascendentem. Si paulo longius se inclinasset senex, praecipites ambo in flumen issemus.
 
-Tertium nempe, antequam percuteret, ego ei brachium meum exhibui, digitis, quemadmodum apud pirum, in summa luce retentis.
+Brachium meum interposui. Lucem, ut olim in culina circa pirum, sic nunc circum meos digitos collegi.
 
-Vidit. Tenuit. Ipse iam se clunibus et cruribus et omnibus corporis partibus attrahens ad me deflexit, et ubi in tuto fuit,
+Ter.
+
+In ossibus meis ictum sensi.
+
+Tullio manum meam arripuit. Alterum genu super asserem traxit, tum alterum. Simul ac pedibus constitit,
 
 «Mitte!» clamavit. «Sine eat!»
 
@@ -219,21 +247,17 @@ Fames, ira, somnus, infirmitas aetatis, quicquid abesse ab eo velis, ab illa una
 
 Senex semel respiravit.
 
-Quam ego rem primum fecerim, voluistis nosse?
+«Caele?»
 
-Ego eum eadem manu qua me modo tenuerat traxi ad os fornicis.
+Non respondit.
 
-«Caelum», inquam.
+Ad sinistram quaesivi gradus. Aqua omnia operuerat. Candidum nescio quid in gurgite semel apparuit. Emisi e manu Tullionem.
 
-Tullio nihil.
+Ille me cepit.
 
-«Quid mihi», inquam, «de illo?»
+«Non istac, filia! Supra, per scalas!»
 
-Nihil. Cohorrescit in aqua summum aliquid candidum et volvitur. Ad partem sinistram rapiunt me ipsa mea genua.
-
-«Noli», inquit. «Illuc modo perge, si tibi vita cara est.»
-
-Nescio quantae res me post haec exspectent. Veniet, si quid de hoc genere fabularum scio, hostis aliquis a quo salus totius mundi pendeat. Ego ne tum quidem pro toto orbe sic curram ut tunc pro uno homine cucurri, nuda fere, veste ad femora scissa, altero calceo in aqua relicto, usque ad postremum earum scalarum gradum ubi Caelum, genibus flexis, utraque manu in ventre Sapae demissa, sub ingenti aquarum fragore audivi blande illi dicentem,
+Nescio quantae res me post haec exspectent. Veniet, si quid de hoc genere fabularum scio, hostis aliquis a quo salus totius mundi pendeat. Ego ne tum quidem pro toto orbe sic curram ut tunc pro uno homine cucurri, nuda fere, veste ad femora scissa, altero calceo in aqua relicto, usque ad postremum earum scalarum gradum ubi Caelum, genibus flexis, utroque bracchio ventrem Sapae complexum, sub ingenti aquarum fragore audivi blande illi dicentem,
 
 «Nunc, si tibi commodum est, me quoque sine natare.»
 
@@ -241,11 +265,11 @@ Non libet mihi narrare quid tunc illi dixerim. Satis habetis me, cum ille paulo 
 
 Quod ad flumen, egregie se gessit.
 
-Ipsa mole a nobis pridie patefacta, e toto eo quod in fossam redundaverat impetu, quamquam vehicula duo a proximo ponte dimovit, ne unum quidem e theatro extraxit hominem. Tibus, qui, ut postea comperimus, ad primum cataractae motum pedes in aqua sentiens, cornu Saturo e manibus extorserat, dedit signum. Fabri, semel admodum, deinde plus quam satis in illo rivo exercitati, ratem misere. Sapa ipsa, ubi rursus in pedes meum restituit Caelum, ad extremum rem adduxit. Natavit enim, quam poterat obliquissime, tota vi aquarum ad se tracta, donec inter duas oppositas moles recta stetit ratis.
+Quod in fossam theatri redundavit, id per emissarium, quem nudius tertius aperueramus, rursus in flumen defluxit. Duo vehicula e proximo ponte deiecit aqua, e theatro ne unum quidem hominem abstulit. Tibus enim, simul ac sensit pedes sibi madescere, cornu Saturo eripuit et signum dedit. Miserunt fabri ratem. Quam cum vis fluminis in obliquum ageret, Sapa, dimisso tandem Caelo, adversa aqua natavit, donec, flexo paulatim cursu fluminis, ratis inter duas moles constitit.
 
 Ubi primum consederunt ligna, a fabris ad utramque ripam funibus alligata sunt.
 
-Ipsa sibi aliud praemii genus eligere maluit. Sumpsit e ratis puppi pisces, haud scio an eosdem quibus nautae cenaturi erant, elegitque in summa inter homines confusione secessum ubi sine interpellatione vesceretur.
+Sapa sibi aliud praemii genus eligere maluit. Sumpsit e ratis puppi pisces, haud scio an eosdem quibus nautae cenaturi erant, elegitque in summa inter homines confusione secessum ubi sine interpellatione vesceretur.
 
 In ipsa, inquam, Veneris nave.
 
@@ -253,7 +277,15 @@ Hinc in ista urbe moris fuit per multos annos, cum de aliqua puella diceretur bo
 
 -----
 
-Iudicium de reddenda pecunia, quod per illa momenta vehementissime agitatum erat, cum Vibia data sollemniter fide nullam esse iam causam cur ad domos suas quisquam properaret, uno ore restituta fabula universi pronuntiassent ut etiam ipsi in navigium admitterentur, haec in me maxime damna intulit.
+Ubi Vibia, inspectis cum fabris rudentibus, in primum gradum processit, omnes simul pecuniam repetiverunt.
+
+«Reddetur», inquit Vibia. «Quibus nummi redditi erunt, ii, rogamus, per dextram porticum exeant, ne impediant eos qui ultimam partem fabulae spectaturi sunt.»
+
+Unus surrexit.
+
+«Ubi», ait, «solvitur, si quis ipse in navem ascendere vult?»
+
+Hinc duo mihi incommoda nata sunt.
 
 Primum ne qua mora fieret, quia neque mutandi vestes neque omnino eas colligendi otium erat, additus mihi est a Neria nodo singulari ad latus exiguus ille pannus quem per totam primam vesperae partem pro signo habuerat classis. Erat in eo luna. Nunc nemo eorum, etiam qui iam satis biberant, potuit ignorare quomodo ambularem, quia, cum crure dextro procedebam, nova luna in caelum, cum sinistro, rursus in fluctus descendebat.
 
@@ -279,7 +311,7 @@ O stulta ego, quae paucis ante diebus verita fuerim ne quis hoc in oppido sciret
 
 «Nihil timueris. Tam exiguis litteris scribam ut vix ipse legas.»
 
-«Maximas», inquit. «Si quis me forte ex iis qui in ultima sede sunt sibi aliquam de meis rebus spem habere putat, is quoque legat.»
+«Maximis», inquit. «Si quis est in ultima sede qui meam Venustam sibi umquam favisse adhuc putet, is quoque legat.»
 
 Et ingressus est.
 
@@ -289,9 +321,13 @@ Hanc solam, inquam, tristem, inopem, bis ad vacua illa umerorum fastigia porrect
 
 Denique, ne sine praemio discederet, semet ipsum, contractis quam potuit turpissime labris, in ungue pollicis osculatus est.
 
-Tantum illi indulsit populus, tam multi ex improviso alii Laurentium, alii Fuscinam, alii mercatorem illum cui, si fabulis fides est, viso cuiusdam mulieris marito ita caput obstupuerat ut subinde pallam ipsius eiusdem mariti ad sudorem sibi abstergendum usurparet, in medium evocabant, ut Titus, dum posset iterum in scenam procedere, totum molendinum per unum diem gubernare potuerit.
+Vix tot in urbe maritos esse crediderim quot tum ex omnibus partibus caveae nominatim ad navem evocati sunt. Tullio, manu ad aurem admota, ne unum quidem praetermisit. Ad quendam locum ter repetendum eum nummis coegerunt. Quarto ipse ille cuius nomen recitabatur duplum dedit ut ad alium transiret.
 
-Processit tamen. Et paulatim Venere de singulis iudicante, non accepto propter barbam Tibo, non propter vocem Saturo, non ipso patre suo multis, ut illa satis fuse dixit, de causis, eo rem adduxit ut iaceret in extrema navi solus et inermis atque una, quam reversa tandem in caelum reliquerat luna, sagitta transfixus.
+Tandem Domitilla in prora constitit.
+
+«Quis mecum navigabit?»
+
+Repulit Tibum propter barbam, Saturum propter vocem, ipsum Tullionem multis, ut illa satis fuse exposuit, de causis. Remansit in puppi solus Titus, inermis, una quam Luna in caelum reditura remiserat sagitta transfixus.
 
 Hinc ille,
 
@@ -303,23 +339,29 @@ Hinc ille,
 
 «Accepi.»
 
-Impositum in gremium duabus manibus caput eius tenuit dum ego e tenuissima parte eiusdem gubernaculi, qua me latere posse credideram, tabulam extuli.
+Excepit in gremium caput eius. Ego e puppi, ubi post gubernaculum latueram, tabulam sustuli. In ea ad quaestionem Veneris iam paratum habebam responsum.
 
-Hoc volumus vos scire. Cum prius de ea re inter nos convenisset, eae erant litterae quas iam scripseram,
+/TITVS/
 
-/TITVM/
+Hoc est quod inter nos convenerat. Novi quae sequebantur verba. Domitilla suum lecturam, Titum e gremio eius surrecturum, nos in aquam flores sparsuras esse sciebam.
 
-Praesens Venus eligeret suum. De vetere parte scaenae, quae erat pingenda, ego una cum Tullione conscium me Caelum habebam. At ubi Domitilla, ut apud veteres mos erat, iussit legi nomen, non ego sola tabulam extuli.
+At illa, lecto nomine, de puppi ad veterem scaenam respexit.
 
-Sustulerunt a tergo mei in singulis naviculis quotquot ea nocte mecum habitum gesserant Nympharum, omnes eodem tempore, ad eandem cum illa mea altitudinem, quinque ingentes litteras. Quae cum deorsum in ipsam aquam caeruleae niterent, vidimus omnes, etiam qui in sublimi erant, sextum earum locum, quem splendidior intercedens obscuritas vacuefecerat.
+«Et tu, Venusta?»
 
-Mehercule, Tullio! Et te voluisse rem clam filio fieri!
+A tergo meo de singulis naviculis quinque Nymphae quinque sustulerunt tabulas. Eadem omnes altitudine, eodem caeruleo lumine fulgebant.
 
-Hoc enim in scaena Titus, cum reliqui nomina scriberent, ante primos ludos semper sua matre iubente fecerat. Etsi tum parvulus octo annorum filius, cogeretur tamen, ut eam manum quam patris fecerat usu ipsa teneret consuetudinem, ultimam Tullionis litteram propria manu addere.
+/T V L L I/
 
-Nunc quoque, tanto iam maior, cum eum locum qui ei relictus erat ex puero quaereret, visus est mihi repente non videre quid ageret. Stabat inter Nymphas, in ipso mari, matre mortua, patre paulo ante e mortis faucibus erepto. Referebatur in oculis lacrimis plenis aureum lumen.
+Sexta deerat.
 
-Ita, cum ad me accessisset, habui tandem cui darem litteram quam totiens feceram in tenebris.
+O Tullio, qui te filium celare posse credidisti!
+
+Postea demum cognovi quem morem habuissent. Octo annorum erat Titus cum mater ei primum permisit ut suum quoque aliquid in illa fabula ageret. Patris nomen ipsa scribebat. Ultimam litteram, facillimam omnium, puero faciendam relinquebat.
+
+Nunc quoque Titus e gremio uxoris surrexit et ad eum locum venit. Tabulam vacuam in manu tenebat. Videbam in oculis eius bina iam tremere lumina. Semel manum admovit. Detracta manu nihil in tabula erat.
+
+Intellexi tandem cur, cum tantam litteram solus in tenebris facere didicisset, puer ille nihilominus ad matrem venire solitus esset.
 
 Argenteam laminam, quam in sinu ad eam rem servaveram, in lucem tuli. Posui digitos eius super meos.
 
@@ -329,8 +371,10 @@ Legimus,
 
 /TVLLIO/
 
-Ceterum quid ad nos attinet quod duo illi per omnem noctem palam osculati sunt,  cum Tullio filium, Titus patrem, alter alteri barbam vellicaret, et tandem Domitilla inter ipsos recepta de exitu fabulae rogaret quid tandem esset actura Venus cum duobus?
+Tullio primus in aquam desiluit. Quid exinde de dea mortali facienda factum sit nescio. Pater filium osculabatur, filius patri barbam vellebat. Tandem Domitilla inter utrumque recepta, «Et nunc», inquit, «quid duobus faciam?»
 
 «Tertium», clamavit quis e media cavea, «facito!»
 
-E qua voce factum est ut ipsi Domitillae, quae quicquid audisset, etiam quod peritissimi viri in secunda mensa ne dicendum quidem censerent, superare optimo suo iure solebat, satis esset os in sinum mariti abdere et altero demum die ad hanc rem respondere.
+Atque ita semel in vita vidi Domitillam, quae vel senes in secunda mensa rubere cogere poterat, os in sinu mariti abscondere.
+
+Postridie respondit.
