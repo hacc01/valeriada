@@ -2,14 +2,14 @@
 
 - capitula/001.org — complete draft (2129 words)
 - capitula/002.org — complete draft (3078 words)
-- capitula/003.org — partial (613 words)
+- capitula/003.org — partial (1518 words)
 
-Manuscript words (whitespace count) 5820
+Manuscript words (whitespace count) 6725
 
 * Last scene and continuity
-III kitchen. Mela rents garden room for an as a day. Valeria has a pang of homesickness. The clothier arrives on a cart.
+III fitting. Neria, tall red-haired elf, rents and sells clothes. Nine asses incl shoes, one down, one each week plus a walk past the shop.
 
 * Next
-Name the clothier. Give Valeria an actual fitting and a choice, and let her see what else she and Caelus have in common.
+End chapter with street walk and negotiation about being seen. Include a lesson on what Caelus can do.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
