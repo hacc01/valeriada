@@ -4,14 +4,14 @@
 - capitula/002.org — complete draft (3078 words)
 - capitula/003.org — complete draft (2136 words)
 - capitula/004.org — complete draft (1554 words)
-- capitula/005.org — partial (790 words)
+- capitula/005.org — complete draft (1557 words)
 
-Manuscript words (whitespace count) 9687
+Manuscript words (whitespace count) 10454
 
 * Last scene and continuity
-V sunset. Tullio’s adult son Titus performs in new theatre, brake high in wall. Sapa lifts water, huge tracks in flour end at lovers’ mural, little ones return. Original ribbon at mill.
+V. Two moons. An e-reader gesture confirms shared Earth. Both moved. She hears her own voice from the cell. Caelus arrived eighteen days earlier.
 
 * Next
-Keep watch in mill together. Discover a clue in movement and a shared origin. Settle disappearing ribbon with a practical answer.
+VI explain voice as a phenomenon of the old players’ water apparatus. Observe the escape and why early answers fail. Allow sleep before work.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
