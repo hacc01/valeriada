@@ -8,13 +8,14 @@
 - capitula/006.org — complete draft (2494 words)
 - capitula/007.org — complete draft (1643 words)
 - capitula/008.org — complete draft (1734 words)
+- capitula/009.org — partial (841 words)
 
-Manuscript words (whitespace count) 16325
+Manuscript words (whitespace count) 17166
 
 * Last scene and continuity
-VIII. Book shared illustration across two worlds, no conclusion yet. Caelus sleeping. She sees Titus’s wife born of water at laundry. Dog at inn.
+IX. Domitilla’s sea costume and Valeria’s first moving foam. Fifth share if proceeds. Day 2 ends.
 
 * Next
-IX. Audition. Local motif luminous margins, underwater risk. Keep moving Latin and playful dialogue. Deliver the promised day-three intimacy with consent. Original book is a translation phenomenon.
+Morning encounter with Caelus. Resolve promises and fault at mill. Present deadline and an honest choice.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].

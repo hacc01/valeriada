@@ -30,3 +30,6 @@ The foundation is sufficiently specific to begin a substantial first-volume comm
 - [[file:capitula/006.org][VI. Pars adversa]]
 - [[file:capitula/007.org][VII. Ars amatoria fullonum]]
 - [[file:capitula/008.org][VIII. Quid fiat in capite sequenti]]
+
+* Workshop
+capitula/009.org in progress. See [[file:resume.org][handoff]].
