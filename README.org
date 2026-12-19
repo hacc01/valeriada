@@ -4,10 +4,14 @@
 
 Valeriada is an original, long-form Latin fantasy light novel series for the Bibliotheca Caeliana: isekai, ecchi romantic comedy, adventure and slice of life. Its central figure is Valeria, a cultured and incorrigibly mischievous adult otaku who finds herself living in the sort of fantasy world she formerly admired in fiction. Its principal romance is with Caelus.
 
-This repository is the canonical literary workspace, not the reader application. The novel itself is to be written in Latin. Editorial documents are in English for precision; everything except the operational AGENTS.md is in Org format.
+The Latin manuscript and the English editorial records live here. Chapter files are in Org format.
 
-* Status
-Volume I is in progress. See the [[file:volumina/volumen-01/index.org][volume index]] for completed drafts.
+* Volumen I — Quis mecum navigabit?
+Edition 0.2 contains the complete first draft in fifteen chapters.
+
+- [[file:volumina/volumen-01/index.org][All fifteen chapters]]
+- [[file:volumina/volumen-01/capitula/001.org][Begin with Chapter I]]
+- [[file:volumina/volumen-01/capitula/003.org][Continue after the opening pair]]
 
 * Reading order for collaborators
 - [[file:fundamenta/identitas.org][Identity and aesthetic charter]]
@@ -18,14 +22,14 @@ Volume I is in progress. See the [[file:volumina/volumen-01/index.org][volume in
 - [[file:fundamenta/argumentum.org][Premise and narrative direction]]
 - [[file:fundamenta/principia-narrativa.org][Narrative craft]]
 - [[file:fundamenta/lingua-et-stilus.org][Latin and style]]
-- [[file:volumina/volumen-01/index.org][Volume I workshop brief]]
+- [[file:volumina/volumen-01/brief.org][Volume I workshop brief]]
 - [[file:continuitas/canon.org][Canon and decision authority]]
 - [[file:continuitas/chronologia.org][Continuity register]]
 - [[file:lexicon/lexicon.org][Working lexicon]]
 - [[file:illustrationes/index.org][Illustration direction]]
 
 * Manuscript
-Each volume has its own index and numbered chapter files under capitula/. A reading order in its index will distinguish publishable Latin chapters from working material. No particular Bibliotheca Caeliana ingestion schema is assumed yet; verify the reader's requirements before integration.
+Each volume has its own index and numbered chapter files under capitula/. The volume index gives the reading order. Each volume’s resume.org records the last verified work for collaborators. Bibliotheca Caeliana import conventions remain open.
 
 * Principle
 An anime light novel written in Latin, not a conventional fantasy novel wearing anime accessories. The romantic relationship is a continuing source of stories, not the point at which the story ends.

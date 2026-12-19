@@ -10,9 +10,19 @@ A small starter lexicon, not a definitive Latin vocabulary. The choices below ar
 | Valeria | Valeriae | f. | Protagonist |
 | Caelus | Caeli | m. | Romantic lead; vocative Caele |
 | Valeriada | Valeriadae | f. | Project/series title, modern coined name |
-| Lyra | Lyrae | f. | Working world name |
-| Rivula | Rivulae | f. | Working town name |
+| Lyra | Lyrae | f. | World of the first volume |
+| Rivula | Rivulae | f. | River town |
 | Mela | Melae | f. | Owner of the laundry by the Pons Vaccae |
+| Neria | Neriae | f. | Clothier with a mobile wardrobe |
+| Vibia | Vibiae | f. | Head of the guild |
+| Satur | Saturi | m. | Guild horn player, vocative Sature |
+| Sapa | Sapae | f. | The miller’s large otter, crescent on the right |
+| Tullio | Tullionis | m. | Miller and former player |
+| Venusta | Venustae | f. | Tullio’s late wife |
+| Titus | Titi | m. | Their son, actor and producer |
+| Domitilla | Domitillae | f. | Actor playing Venus |
+| Minerva | Minervae | f. | Innkeeper |
+| Tibus | Tibi | m. | Harbour master, vocative Tibe |
 
 * Ordinary terms and adaptive uses
 | Latin | Intended meaning |
@@ -34,6 +44,11 @@ A small starter lexicon, not a definitive Latin vocabulary. The choices below ar
 | coxae | hips (check precise intended sense) |
 | lumbi | loins |
 | lacerti | upper arms |
+| fibula | clasp or fastener |
+| cataracta | sluice gate regulating the water for the theatre |
+| emissarium | overflow channel returning water to the river |
+| argenteoli | little silver fish associated with sounds in water |
+| as, assis | small coin, sixteen to the denarius in Rivula |
 
 * Method
 Choose words as a novelist, not a glossary translator. Modern genre concepts may be expressed descriptively, with natural Latin phrases or transparent coinages. Preserve idiomatic declension. Valeria may remember original-world otaku terminology, but the narrative should not depend on clusters of unexplained loans. Any playful coined terms should be motivated by character voice.

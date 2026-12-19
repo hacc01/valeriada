@@ -1,5 +1,10 @@
 #+TITLE: Mutationes
 
+* 0.2 — Quis mecum navigabit? (2026-12-19)
+- Complete the first Latin draft of Volume I in fifteen chapters, preserving the opening pair and adding III–XV.
+- Revise the new chapters for voice, language, action and continuity. A dedicated philological review remains open.
+- Add the reader’s index, preserve the original brief separately and update the chapter record, lexicon and handoff.
+
 * 0.1 — Foundational edition (2026-12-17)
 - Establish series identity, Valeria and Caelus profiles, major aesthetic and romantic decisions, and an initial Latin literary charter.
 - Add a delegated working isekai premise, world framework and Volume I direction.

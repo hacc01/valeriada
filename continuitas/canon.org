@@ -1,6 +1,6 @@
 #+TITLE: Registrum canonis
 #+LANGUAGE: en
-#+DATE: 2026-12-17
+#+DATE: 2026-12-19
 
 * Authority and status
 This first foundational edition distinguishes established artistic decisions from delegated, revisable choices. A working proposal is not a published event. Later explicit corrections and completed approved manuscripts must be reflected here; do not silently change a significant premise.
@@ -20,10 +20,21 @@ This first foundational edition distinguishes established artistic decisions fro
 - First-person Valeria narration, with clearly identified occasional alternate viewpoints if useful.
 - Accessible literary Latin without routine macrons; editable editorial guidance in English.
 - The proposed world name Lyra, starting town Rivula, magic's ordinary and adventurous uses, Valeria's magical affinities and Caelus's martial affinities.
-- Opening region and loose Volume I direction; exact meeting, supporting cast, titles and chapter structure remain open.
+- Volume I now has a full draft. Its narrative choices are recorded below for continuity during review.
 
 * Matters not fixed
-Ultimate cosmology; world map; precise magic taxonomy; backstories beyond the profiles; secondary cast and long-term arc; final clothing or character art; volume counts; complete romantic chronology; Bibliotheca Caeliana import conventions.
+Ultimate cosmology; world map; precise magic taxonomy; backstories beyond the profiles; future cast and long-term arc; final clothing or character art; volume counts; complete romantic chronology; Bibliotheca Caeliana import conventions.
 
 * Narrative canon
 First-draft events are recorded separately pending approval. See [[file:chronologia.org]].
+
+* Volume I working continuity • spoilers through XV
+These are the choices of the 0.2 manuscript, pending author review. Preserve them when continuing this draft.
+
+- Valeria tells the story in the first person, sometimes addressing her readers. She and Caelus meet in Rivula, Lyra, eighteen days after his arrival. Their memories, the gesture for turning a page, and small defects in a familiar drawing matter more to their recognition than any account of why they crossed over.
+- Valeria works for Mela, who rents her the garden room. She has paid Neria for the blue outfit. The pointed hat was lent to her. The evening gown is a gift. Keep Caelus’s polished bronze clasp distinct from the silver fastener with wings and the gold clasp on the gown.
+- Both can misjudge the cost of their abilities. Valeria can draw a likeness in light and animate several images. Her eyes suffer when she supplies too much of the light herself. A lamp, moving shadows and prepared silver shapes give her alternatives. Caelus can reinforce his body, with very real strain and bruising.
+- Water in Rivula can reproduce voices and gestures. The question of what such an image experiences is open. Caelus misses his sister’s voice. He has no recording of it.
+- Tullio and his son Titus have performed together again. Venusta was Tullio’s wife and Titus’s mother. Domitilla is Titus’s wife. Keep the performed myth distinct from both family histories.
+- The couple have chosen each other, exchanged letters and shared a morning in the garden room. Caelus has a second key. Their private night is left private. His susceptibility to beauty and her particular delight in it continue.
+- On the tenth morning they are still in Rivula. The white horse can cross the margin of the book. The mountain and its enormous sleeper are a destination they want to explore. The route, timing, properties of the book and ultimate cause of their arrival remain open.

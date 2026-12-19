@@ -19,9 +19,9 @@
 Manuscript words (whitespace count) 31020
 
 * Last scene and continuity
-All fifteen chapters complete, including the final exchange in the garden room. Initial literary and Latin pass through XV.
+Volume I, Quis mecum navigabit?, is complete in first draft. XV closes on day 10 in the garden room. The couple have each made a choice. The final page opens a possibility for a later journey. See [[file:../../continuitas/canon.org][working continuity]] for details.
 
 * Next
-Check chapter sequence, index and editorial continuity, then verify the remote files.
+No unfinished scenes. Edition 0.2 has had an initial literary and language pass. A dedicated philological review and author feedback remain open. Keep the final exchange in XV as the end of this volume.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].

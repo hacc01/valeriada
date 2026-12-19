@@ -1,16 +1,8 @@
 #+TITLE: Chronologia
 #+LANGUAGE: en
 
-* Proposed pre-narrative sequence
-- Valeria and Caelus live their separate adult lives in the original world.
-- Caelus arrives in the new world first, perhaps a few weeks before Valeria.
-- Valeria arrives, retaining her identity and memories.
-- They meet during the first volume.
-
-This is an ordering proposal, not a dated record of events. Details must be reconciled with the actual manuscript.
-
-* Canonical timeline
-Working continuity of the first draft.
+* Volumen I — Quis mecum navigabit?
+Working timeline of edition 0.2, with spoilers. Day 1 begins with Valeria waking in Rivula. Caelus arrived eighteen days earlier. Both remember separate lives in their original world.
 
 | Volume/chapter | In-world date | Location | Event | Continuity consequences |
 |----------------+---------------+----------+-------+-------------------------|
@@ -19,16 +11,16 @@ Working continuity of the first draft.
 | I.3 | Day 1, late morning | Kitchen and alley | Neria outfits Valeria. A garden room and a trial job. | One as left. Caelus strengthens his arm. They agree to meet tomorrow and the day after. |
 | I.4 | Day 1, afternoon | Bridge and guild | They spend one as each, agree equal shares. Vibia and the miller. | Sapa is huge with a right crescent. The small otter’s crescent is on the left. No cash for Valeria. |
 | I.5 | Day 1, evening | Mill | Tullio, Titus and the mural. The pair identify each other as fellow arrivals. | White and gold moons. 18 days apart. Valeria’s voice in the cell. Two different sizes of tracks. |
-| I.6 | Night 1 to dawn | Mill | The pair solve the otter route. Titus is reviving his mother’s play. | Six asses each and cheese shared. Sound in water. A dangerous opening below the seats. Valeria slept through it. |
+| I.6 | Night 1 to dawn | Mill | The pair solve the otter route. Titus is reviving his mother’s play. | Six asses each and cheese shared. Sound in water. A dangerous opening below the seats. Valeria sleeps through part of the night. |
 | I.7 | Day 2 | Laundry and flower seller | Eye strain and nap, then an appointment under the violets. | Eight asses left. She takes Caelus back to his inn. |
 | I.8 | Day 2, evening | Minerva’s inn, laundry | They test writing, discuss a kiss. A shared picture in a private book. | She leaves him a note. Neria’s dog remains with him. Titus’s wife rehearses in a shell. |
 | I.9 | Day 2 night to day 3 morning | Yard, garden | Valeria joins the show. The pair deliberately kiss. | Fee one fifth of proceeds. A word in wet light, discovered power. Keep advances. |
 | I.10 | Day 7 | Theatre and baths | The sluice is unsafe. Sea foam rehearsal. | White builders eat rotten wood. Inspection day 8, performance day 9. Valeria has control of moving multiple images. |
 | I.11 | Day 7, later | Old outfall | Mobile dam fails, both swept to boat. | Both fooled. Shadow lure, tapping and pulse. Exit partly cleared. Verify safety before play. |
-| I.12 | Day 8 | Guild and Valeria’s room | Inspection passes. A day of rest. The two talk about home and what a reflection might feel. | No magic for day 8. A denarius equals sixteen asses. |
-| I.13 | Day 8 dusk | Backstage | Valeria arranges to restore Tullio’s name with reflected light. Caelus asks her out. | Venusta’s part is now Domitilla’s. The crowd knows the candidates’ custom. |
+| I.12 | Day 8 | Guild and Valeria’s room | Satur explains the blockage. A day of rest for Valeria. The two talk about home and what a reflection might feel. | No magic for day 8. A denarius equals sixteen asses. |
+| I.13 | Day 8 dusk | Backstage | Valeria arranges to restore Tullio’s name with reflected light. Caelus asks her out. | Venusta’s part is now Domitilla’s. The audience knows the custom of calling out candidates. |
 | I.14 | Day 9 | Old theatre | Sluice hinge fails. Relief channel and emergency raft work. Titus honours his father onstage. | Show completed, dinner still ahead. One shoe lost. Caelus has returned to her. |
-| I.15 | Day 9 night and morning 10 | Minerva’s inn and garden room | A private dinner, letters, two keys and plans for the mountain. | The two choose each other explicitly. He has tiny horses. Their next journey remains ahead. |
+| I.15 | Day 9 night and morning 10 | Minerva’s inn and garden room | A private dinner, letters, two keys and plans for the mountain. | The two choose each other explicitly. The horses and the illustrated pasture appear. Their next journey remains ahead. |
 
 * Maintenance
 Add meaningful chronology and changes of location, capabilities, possessions, relationships and character knowledge as the story develops. Distinguish what the reader knows from what each character knows. Preserve prior committed narrative unless a deliberate revision is made. The register is a reference, not a replacement for reading the chapters.
