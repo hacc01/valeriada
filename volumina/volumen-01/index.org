@@ -26,3 +26,6 @@ The foundation is sufficiently specific to begin a substantial first-volume comm
 - [[file:capitula/002.org][II. Tertia fibula]]
 - [[file:capitula/003.org][III. Quae pars vestis plurimi constet]]
 - [[file:capitula/004.org][IV. De lucro quod capi potest ex una lutra]]
+
+* Workshop
+capitula/005.org in progress. See [[file:resume.org][handoff]].
