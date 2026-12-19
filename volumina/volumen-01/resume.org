@@ -5,23 +5,23 @@
 - capitula/003.org — complete draft (2149 words)
 - capitula/004.org — complete draft (1555 words)
 - capitula/005.org — complete draft (1557 words)
-- capitula/006.org — complete draft (2479 words)
+- capitula/006.org — complete draft (2488 words)
 - capitula/007.org — complete draft (1631 words)
 - capitula/008.org — complete draft (1732 words)
 - capitula/009.org — complete draft (1799 words)
-- capitula/010.org — complete draft (1666 words)
-- capitula/011.org — complete draft (2639 words)
-- capitula/012.org — complete draft (1702 words)
-- capitula/013.org — complete draft (1646 words)
+- capitula/010.org — complete draft (1661 words)
+- capitula/011.org — complete draft (2562 words)
+- capitula/012.org — complete draft (1494 words)
+- capitula/013.org — complete draft (1519 words)
 - capitula/014.org — complete draft (3480 words)
 - capitula/015.org — complete draft (3255 words)
 
-Manuscript words (whitespace count) 32497
+Manuscript words (whitespace count) 32089
 
 * Last scene and continuity
-All fifteen chapters drafted. First editorial pass through IX.
+Complete draft through XV. Revised the mill, bath, channel and rehearsal through XIII.
 
 * Next
-Review X–XV and prepare the volume index and registers.
+Review the final performance and dinner, then complete the registers and index.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
