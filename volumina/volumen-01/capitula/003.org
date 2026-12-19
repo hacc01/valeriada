@@ -23,7 +23,7 @@ Paululum exspectavit.
 
 Aperui os. Clausi. Detraxi tandem linteum ex ansa fenestrae, cui, dum nimis longe prospicio, ita inhaeserat ut, si unus adhuc angulus Caelo fuisset praetereundus, in magno discrimine versatura fuerim.
 
-«Matre me interrogata», inquam, «nomen eius equidem dicere possum.»
+«Si de matre mea quaeris», inquam, «nomen eius equidem dicere possum.»
 
 «At dicere non vis. Nec ego de matre tua volo audire. Mane hic.»
 
@@ -39,7 +39,7 @@ Clavem versavi. Dens ei unus deerat. In ceteris, praesertim in uno, pusillae cae
 
 «Quis ante me ibi habitavit?»
 
-«Filius. Nunc apud socerum habitat. Foemina eius indidem est unde tu.»
+«Filius. Nunc apud socerum habitat. Uxor eius indidem est unde tu.»
 
 Resiliit mihi cor in pectore.
 
@@ -61,7 +61,7 @@ Ita multo peius.
 
 Reposui.
 
-Quam saepe ego, ludi alicuius initio, postquam magistram quandam pulcherrimam, qua me periculis obiectura essem, per duas horas finxeram, primo statim vico, ubi mihi tres nummi et clavis et munus aliquod ridiculum datum erat, ludo relicto dormitum ieram! Postridie enim, cum vacaret, tum demum ludere inciperem.
+Quam saepe ego, ludi alicuius initio, postquam magam quandam pulcherrimam, cuius in corpore tot pericula aditura essem, per duas horas finxeram, primo statim vico, ubi mihi tres nummi et clavis et munus aliquod ridiculum datum erat, ludo relicto dormitum ieram! Postridie enim, cum vacaret, tum demum ludere inciperem.
 
 Nunc quoque, si potuissem, puto me velle paulisper abire. Domum, ad mensam meam. Vellem imaginem huius mensae, stipis, taeniae, claviculae, omnia denique quae mihi data erant, alicui ostendere et dicere, en, vide quam belle initium fecerint!
 
@@ -153,7 +153,7 @@ Sed perita erat artis suae. Cum acciperet e manibus meis linteum, iam aliam rem 
 
 In meum commodum factum est quod Neriae socia, quae eodem vestium genere atque ego utebatur, mense superiore, cum pulcherrima vellet videri in nuptiis sororis, adeo pulchra visa erat sponso ut domum suam redire non auderet.
 
-«Apud me», inquit Neria, «reliquit vestes. Vult eas divendi. De pretio si convenerit, hodie assem dabis, deinde singulis septimanis binos, quoad totum solveris. Reliqua tibi locabo. Verte te. Respira.»
+«Apud me», inquit Neria, «reliquit vestes. Vult eas divendi. De pretio si convenerit, hodie assem dabis, deinde singulis septimanis binos asses, quoad totum solveris. Quae emere nolueris, ea tibi locabo. Verte te. Respira.»
 
 «Respiro.»
 
@@ -229,7 +229,7 @@ Non quod ita statuissem. In proximo scamno ut sederem genua ipsa mihi suaserunt.
 
 Iam de aliquo inter se convenerant.
 
-«Semel in hebdomada», ait ad me conversa, «hora qua ex palaestra iuvenes exeunt, praeter tabernam meam obambulabis. Si quis rogabit cuius opus sit, dices. Pro mercede singulos tibi nummos de pretio remittam. Et has manicas addam.»
+«Semel in hebdomada», ait ad me conversa, «hora qua ex palaestra iuvenes exeunt, praeter tabernam meam obambulabis. Si quis rogabit cuius opus sit, dices. Ita ex binis assibus quos mihi in singulas hebdomadas debes alterum tibi remittam. Et has manicas addam.»
 
 «Quantum est totum?»
 

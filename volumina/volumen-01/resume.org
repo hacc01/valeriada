@@ -2,13 +2,13 @@
 
 - capitula/001.org — complete draft (2129 words)
 - capitula/002.org — complete draft (3078 words)
-- capitula/003.org — complete draft (2136 words)
-- capitula/004.org — complete draft (1554 words)
+- capitula/003.org — complete draft (2149 words)
+- capitula/004.org — complete draft (1555 words)
 - capitula/005.org — complete draft (1557 words)
-- capitula/006.org — complete draft (2494 words)
-- capitula/007.org — complete draft (1643 words)
-- capitula/008.org — complete draft (1734 words)
-- capitula/009.org — complete draft (1802 words)
+- capitula/006.org — complete draft (2479 words)
+- capitula/007.org — complete draft (1631 words)
+- capitula/008.org — complete draft (1732 words)
+- capitula/009.org — complete draft (1799 words)
 - capitula/010.org — complete draft (1666 words)
 - capitula/011.org — complete draft (2639 words)
 - capitula/012.org — complete draft (1702 words)
@@ -16,12 +16,12 @@
 - capitula/014.org — complete draft (3480 words)
 - capitula/015.org — complete draft (3255 words)
 
-Manuscript words (whitespace count) 32515
+Manuscript words (whitespace count) 32497
 
 * Last scene and continuity
-XV closes Volume I. A second key, future journey and the page turned. First draft all chapters written. Review and title pending.
+All fifteen chapters drafted. First editorial pass through IX.
 
 * Next
-Literary and linguistic review, update front matter, establish end-state record.
+Review X–XV and prepare the volume index and registers.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
