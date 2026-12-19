@@ -31,6 +31,4 @@ The foundation is sufficiently specific to begin a substantial first-volume comm
 - [[file:capitula/007.org][VII. Ars amatoria fullonum]]
 - [[file:capitula/008.org][VIII. Quid fiat in capite sequenti]]
 - [[file:capitula/009.org][IX. Venus in sicco]]
-
-* Workshop
-capitula/010.org in progress. See [[file:resume.org][handoff]].
+- [[file:capitula/010.org][X. In quo duae sunt Veneres]]
