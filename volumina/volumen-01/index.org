@@ -32,6 +32,4 @@ The foundation is sufficiently specific to begin a substantial first-volume comm
 - [[file:capitula/008.org][VIII. Quid fiat in capite sequenti]]
 - [[file:capitula/009.org][IX. Venus in sicco]]
 - [[file:capitula/010.org][X. In quo duae sunt Veneres]]
-
-* Workshop
-capitula/011.org in progress. See [[file:resume.org][handoff]].
+- [[file:capitula/011.org][XI. Puellae quae dracones occidunt]]

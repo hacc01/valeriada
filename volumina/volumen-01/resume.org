@@ -10,14 +10,14 @@
 - capitula/008.org — complete draft (1734 words)
 - capitula/009.org — complete draft (1802 words)
 - capitula/010.org — complete draft (1666 words)
-- capitula/011.org — partial (1613 words)
+- capitula/011.org — complete draft (2639 words)
 
-Manuscript words (whitespace count) 21406
+Manuscript words (whitespace count) 22432
 
 * Last scene and continuity
-XI. In overflow passage their own echo draws hands. Escape to top of blockage using pulse. Three-tooth builders chase shadows. She bit his good shoulder.
+XI. They both misread water echoes, find each other by touch and flush out the blockage. Tibus collects them. Bite on left, bruise right. Blackout/afterimage limit next.
 
 * Next
-Identify actual danger from masonry dam and echo. Resolve rescue with both taking initiative. No arbitrary new abilities.
+XII recovery and inspection. Tibus’s advice did not work as planned. Resolve technical stakes. Give the pair a real disagreement and decision. Reconcile time of Tibus rescue.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
