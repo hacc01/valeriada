@@ -2,13 +2,14 @@
 
 - capitula/001.org — complete draft (2129 words)
 - capitula/002.org — complete draft (3078 words)
+- capitula/003.org — partial (613 words)
 
-Manuscript words (whitespace count) 5207
+Manuscript words (whitespace count) 5820
 
 * Last scene and continuity
-Opening pair intact. Day 1 morning, kitchen, after his second look. 3 asses, brass clasp. Otter bounty 12. Work at dawn.
+III kitchen. Mela rents garden room for an as a day. Valeria has a pang of homesickness. The clothier arrives on a cart.
 
 * Next
-III fitting. Working arc through the guild and mill, a disused waterway beneath a riverside theatre and a night of moving pictures. Close the local adventure and give the pair a deliberate romantic choice. Keep first-person Valeria.
+Name the clothier. Give Valeria an actual fitting and a choice, and let her see what else she and Caelus have in common.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
