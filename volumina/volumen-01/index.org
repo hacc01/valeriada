@@ -36,3 +36,6 @@ The foundation is sufficiently specific to begin a substantial first-volume comm
 - [[file:capitula/012.org][XII. Duo denarii]]
 - [[file:capitula/013.org][XIII. Qui semel audiunt]]
 - [[file:capitula/014.org][XIV. Quis mecum navigabit?]]
+
+* Workshop
+capitula/015.org in progress. See [[file:resume.org][handoff]].

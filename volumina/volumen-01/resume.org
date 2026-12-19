@@ -14,13 +14,14 @@
 - capitula/012.org — complete draft (1702 words)
 - capitula/013.org — complete draft (1646 words)
 - capitula/014.org — complete draft (3480 words)
+- capitula/015.org — partial (1069 words)
 
-Manuscript words (whitespace count) 29260
+Manuscript words (whitespace count) 30329
 
 * Last scene and continuity
-XIV. Spillway works. Crew stops water. The play ends with Titus choosing to finish Tullio's name. Audience and both generations.
+XV stairway and supper. She says Adsum. Immanuel and home. Sea was the cook. Minerva mentions dog.
 
 * Next
-XV payoff and dinner. A new adult couple, place to belong, one shared decision. Keep heat, comedy and visual appeal. Do an editorial pass on XIV and XII especially.
+Finish genuine date, mutual explicit intention, choose a future together. Bookend. Short coda if it earns its place.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
