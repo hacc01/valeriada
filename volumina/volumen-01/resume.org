@@ -13,14 +13,14 @@
 - capitula/011.org — complete draft (2639 words)
 - capitula/012.org — complete draft (1702 words)
 - capitula/013.org — complete draft (1646 words)
-- capitula/014.org — partial (1459 words)
+- capitula/014.org — partial (2410 words)
 
-Manuscript words (whitespace count) 27239
+Manuscript words (whitespace count) 28190
 
 * Last scene and continuity
-XIV. Neria moons run wild when Valeria goes to tease him. Flower seller holds lamp. Tullio and Sapa absent. Water climbing.
+XIV. Real sluice support failed. They rescue Tullio and hear Venusta’s three knocks. Sapa caught Caelus, ratchet failed, water follows overflow. He survived.
 
 * Next
-They find Tullio. Choice of using final sound, ancient boat. Make clear danger, physical teamwork, end scene with return to show.
+Finish performance and comedy now. Emergency raft and spillway take load, issue immediate signal. Let Titus see his father, audience story and choice.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
