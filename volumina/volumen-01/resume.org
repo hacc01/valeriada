@@ -10,13 +10,14 @@
 - capitula/008.org — complete draft (1734 words)
 - capitula/009.org — complete draft (1802 words)
 - capitula/010.org — complete draft (1666 words)
+- capitula/011.org — partial (755 words)
 
-Manuscript words (whitespace count) 19793
+Manuscript words (whitespace count) 20548
 
 * Last scene and continuity
-X bath. White shipyard creatures repair mortar but eat wood. Full play in two days, inspection tomorrow. Caelus and Valeria negotiate jealousy after an encounter with Domitilla.
+XI Tibus lends a leaky boat. The two want to visit the sleeping dragon. Caelus quietly resents always paying or protecting, struggles to accept help.
 
 * Next
-XI port plan and field adventure. Need dry staging, protect mill, physical action, Caelus's craft, paired choice.
+At outlet check link to sluice. Clear danger with work crew and water reflections. Let him have a vivid goal, his own failure.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
