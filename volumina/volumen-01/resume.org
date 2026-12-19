@@ -14,14 +14,14 @@
 - capitula/012.org — complete draft (1494 words)
 - capitula/013.org — complete draft (1519 words)
 - capitula/014.org — complete draft (3090 words)
-- capitula/015.org — complete draft (2791 words)
+- capitula/015.org — complete draft (2576 words)
 
-Manuscript words (whitespace count) 31235
+Manuscript words (whitespace count) 31020
 
 * Last scene and continuity
-Chapter XV dinner and exchange of letters reviewed. The volume is fully drafted.
+All fifteen chapters complete, including the final exchange in the garden room. Initial literary and Latin pass through XV.
 
 * Next
-Check the morning coda, typography and continuity. Finish front matter.
+Check chapter sequence, index and editorial continuity, then verify the remote files.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
