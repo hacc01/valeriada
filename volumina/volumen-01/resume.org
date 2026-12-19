@@ -7,14 +7,14 @@
 - capitula/005.org — complete draft (1557 words)
 - capitula/006.org — complete draft (2494 words)
 - capitula/007.org — complete draft (1643 words)
-- capitula/008.org — partial (810 words)
+- capitula/008.org — complete draft (1734 words)
 
-Manuscript words (whitespace count) 15401
+Manuscript words (whitespace count) 16325
 
 * Last scene and continuity
-VIII. They experience translation in reading. Basium / panem, heated promise of tomorrow. Bruise, ointment. Shared cheese.
+VIII. Book shared illustration across two worlds, no conclusion yet. Caelus sleeping. She sees Titus’s wife born of water at laundry. Dog at inn.
 
 * Next
-Introduce Minerva and Titus’s wife in courtyard after he sleeps. Evening and her first night alone in her room, address lost home and how she chooses next job.
+IX. Audition. Local motif luminous margins, underwater risk. Keep moving Latin and playful dialogue. Deliver the promised day-three intimacy with consent. Original book is a translation phenomenon.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
