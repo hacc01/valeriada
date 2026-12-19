@@ -9,13 +9,14 @@
 - capitula/007.org — complete draft (1643 words)
 - capitula/008.org — complete draft (1734 words)
 - capitula/009.org — complete draft (1802 words)
+- capitula/010.org — partial (689 words)
 
-Manuscript words (whitespace count) 18127
+Manuscript words (whitespace count) 18816
 
 * Last scene and continuity
-IX morning, their first kisses. Wet light records ‘Iterum’ involuntarily. Valeria tells reader the rest is private.
+X. Day 7. Rotten sluice eaten by toothed white creatures. Inland stage basin can flood to float ships, excess flows back toward mill. Titus wounded, Domitilla safe. Inspection tomorrow, play day 9.
 
 * Next
-X at theatre. Establish clear concrete danger, motive, deadline. Caelus's limited arm, the effect of the nova on visual magic.
+Build a practical response. Fix today’s time of brace replacement. Let Caelus and Domitilla have believable fun. Clarify second Venus and tie to projected light.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
