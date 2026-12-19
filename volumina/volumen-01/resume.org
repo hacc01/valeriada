@@ -1,16 +1,16 @@
 #+TITLE: Volumen I — Editorial handoff
 
 * Working text
-- capitula/001.org — complete draft (2113 words)
-- capitula/002.org — complete draft (3005 words)
+- capitula/001.org — complete draft (2130 words)
+- capitula/002.org — complete draft (3079 words)
 
-Total prose words by whitespace count: 5118
+Total prose words by whitespace count: 5209
 
 * Last checkpoint
-Chapters I–II complete in draft. He looks back from the riverside alley.
+I and II complete in first draft, initial language and continuity pass done. Caelus looks back from the alley.
 
 * Continue from here
-III. While he is away give Mela and Valeria some room. Bring the woman who rents clothing here for a fitting. Let Valeria choose. A lead on the missing otter awaits at the guild.
+III opens with Mela and Valeria alone in the kitchen. Caelus is fetching a woman who rents clothes. Valeria wants to turn his head twice. Give the fitting room to breathe. Guild later, in pursuit of a miller’s 12-as reward for the escape route.
 
 * Working continuity
-Mela promises work at dawn tomorrow. Valeria has three asses and Caelus’s third brass clasp as pledge. Her slip dries, green hood and towel borrowed. Red ribbon ties her hair. He saw her frame him at breakfast. Pear test needed a luminous edge. They do not know each other’s origins. Miller's green-ribboned otter swam upstream, the reason for its visit remains unknown.
+Morning, first day. Red hair ribbon and loose curl. She has his brass clasp and 3 asses for today. White slip drying, green hood and linen borrowed. Mela’s husband is ill. Trial at dawn for 3 asses, show customers colors. Caelus recovered clothes. Neither knows the other's origin. The otter draws river water up to its tail, stole a clasp and stowed away in a basket. How it repeatedly escapes the locked mill is unknown. An illuminated edge helped Valeria project a pear. Touch disrupted it. Mela saw the projection of his abdomen. Caelus looked down after Valeria erased it.
