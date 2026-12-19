@@ -14,14 +14,14 @@
 - capitula/012.org — complete draft (1494 words)
 - capitula/013.org — complete draft (1519 words)
 - capitula/014.org — complete draft (3090 words)
-- capitula/015.org — complete draft (3255 words)
+- capitula/015.org — complete draft (2791 words)
 
-Manuscript words (whitespace count) 31699
+Manuscript words (whitespace count) 31235
 
 * Last scene and continuity
-XIV reviewed. The final boat answers the question twice.
+Chapter XV dinner and exchange of letters reviewed. The volume is fully drafted.
 
 * Next
-Review XV and complete the index and continuity records.
+Check the morning coda, typography and continuity. Finish front matter.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
