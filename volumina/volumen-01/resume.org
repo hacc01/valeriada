@@ -3,13 +3,14 @@
 - capitula/001.org — complete draft (2129 words)
 - capitula/002.org — complete draft (3078 words)
 - capitula/003.org — complete draft (2136 words)
+- capitula/004.org — partial (708 words)
 
-Manuscript words (whitespace count) 7343
+Manuscript words (whitespace count) 8051
 
 * Last scene and continuity
-III ends at the bridge, holding hands. She owes eight, pays one and earns one per week. Hat loaned without bell, one as left, room key, brass clasp.
+IV. Both spent one as each on kissing cakes. Guild prefect with a transparent neck. Satur has a horn.
 
 * Next
-IV let Rivula and guild unfold, miller interview. Keep the promise of tomorrow at the alley.
+Let them actually negotiate, meet miller. Valeria must retain agency, no instant advancement.
 
 See also [[file:../../continuitas/chronologia.org][chapter record]].
