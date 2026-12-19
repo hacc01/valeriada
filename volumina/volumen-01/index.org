@@ -28,3 +28,6 @@ The foundation is sufficiently specific to begin a substantial first-volume comm
 - [[file:capitula/004.org][IV. De lucro quod capi potest ex una lutra]]
 - [[file:capitula/005.org][V. Si vigilas, verte paginam]]
 - [[file:capitula/006.org][VI. Pars adversa]]
+
+* Workshop
+capitula/007.org in progress. See [[file:resume.org][handoff]].
