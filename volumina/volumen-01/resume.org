@@ -1,15 +1,15 @@
 #+TITLE: Volumen I — Editorial handoff
 
 * Working text
-No prose yet.
+- capitula/001.org — partial (632 words)
 
-Total prose words by whitespace count: 0
+Total prose words by whitespace count: 632
 
 * Last checkpoint
-Opening plan saved.
+I, opening. Valeria wants a mirror.
 
 * Continue from here
-Begin with Valeria waking on the linen drying nets high above Rivula. Give her time to discover her new self. A laundress needs help with the wind. A man on the opposite roof will have an excellent view.
+Let her see her face by accident through a quirk of light on the net. The roof opposite has a fig tree and three tubs.
 
 * Working continuity
-Working possibilities only. The town uses broad nets and enchanted sails for its laundries. Let the people who work there bring her into the town. No title fixed.
+Day one, morning. Valeria wears a white linen slip and a worn red hair ribbon twice around her right wrist. The boat below has passed. Six little dragons on a laundry pole.
