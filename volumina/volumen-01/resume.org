@@ -1,15 +1,15 @@
 #+TITLE: Volumen I — Editorial handoff
 
 * Working text
-- capitula/001.org — partial (632 words)
+- capitula/001.org — partial (1317 words)
 
-Total prose words by whitespace count: 632
+Total prose words by whitespace count: 1317
 
 * Last checkpoint
-I, opening. Valeria wants a mirror.
+I, second scene. The laundress has overheard her choice of avatar.
 
 * Continue from here
-Let her see her face by accident through a quirk of light on the net. The roof opposite has a fig tree and three tubs.
+Resolve the suspicion about the laundress’s hair. Introduce the wind and the opposite roof.
 
 * Working continuity
-Day one, morning. Valeria wears a white linen slip and a worn red hair ribbon twice around her right wrist. The boat below has passed. Six little dragons on a laundry pole.
+A ladder beside a chimney, a narrow stretch of roof under the near end of the net. The white slip has an embroidered bow and arrow. Two-handled mirror shows the whole body and rotates the image. Neither woman has introduced herself.
